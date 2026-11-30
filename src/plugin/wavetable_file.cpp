@@ -301,7 +301,7 @@ namespace oxide
         juce::MemoryInputStream in (packed.getData(), packed.getDataSize(), false);
         juce::GZIPDecompressorInputStream unzip (in);
         juce::MemoryBlock codes;
-        unzip.readIntoMemoryBlock (codes, (juce::ssize_t) Wavetable::kMaxFrames * Wavetable::kSteps + 1);
+        unzip.readIntoMemoryBlock (codes, Wavetable::kMaxFrames * Wavetable::kSteps + 1);
         if (codes.getSize() != (size_t) frames * (size_t) Wavetable::kSteps)
             return nullptr;
         return Wavetable::fromCodes (static_cast<const std::uint8_t*> (codes.getData()), frames, xml.getStringAttribute ("name").toStdString());
