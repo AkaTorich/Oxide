@@ -1,0 +1,28 @@
+Oxide @VERSION@ - how to install
+================================
+
+This folder holds two things: Plugin (the instrument) and Oxide (its presets).
+
+1. The plugin
+   Windows: copy Plugin\Oxide.vst3 to C:\Program Files\Common Files\VST3
+            (Oxide.exe is the standalone program: run it from anywhere)
+   macOS:   copy Plugin/Oxide.vst3 to ~/Library/Audio/Plug-Ins/VST3
+            and Plugin/Oxide.component to ~/Library/Audio/Plug-Ins/Components
+            (Oxide.app is the standalone program). The build is not signed: the first time, open it
+            with a right click - Open, or allow it in System Settings - Privacy & Security.
+   Linux:   copy Plugin/Oxide.vst3 to ~/.vst3 (Plugin/Oxide is the standalone program)
+
+2. The presets
+   The ten factory banks, 512 voices, one bank a kind of sound (Bass, Leads, Brass, Keys, Plucks, Pads, FX, Arp,
+   Psytrance, Acid), are built into the plugin: at its first start it writes them to Documents/Oxide/Banks. The folder
+   Oxide here holds the same banks as files, to have them at hand, and the skin OSCar_Studio: copy its Skins folder to
+   Documents/Oxide/Skins and choose it in the display's menu (Skin). Save Preset As (the display's menu) stores your
+   sounds in Documents/Oxide/Banks/User.oxidebank; skins go to Documents/Oxide/Skins (the display's menu: Skin,
+   Export Skin).
+
+3. Scan for new plugins in your DAW and load Oxide as an instrument. It is monophonic (DUO plays two keys); its
+   repeats and arpeggio run on its own TEMPO, or on the DAW's clock when TEMPO is turned all the way left (EXT) or
+   TRIGGERING stands at EXT - then only while the DAW plays.
+
+Oxide is free software under the GNU General Public License v3 (LICENSE.txt). Its decimator is taken from Vital by
+Matt Tytel; its ARP tab comes from Corpuscular, which is based on Vital.

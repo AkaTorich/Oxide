@@ -1,0 +1,706 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<OxideBank name="FX">
+  <Preset name="Siren">
+    <p id="osc1_wave" v="2"/>
+    <p id="osc2_wave" v="0"/>
+    <p id="osc2_octave" v="3"/>
+    <p id="osc_balance" v="0.4"/>
+    <p id="lfo_rate" v="0.3457"/>
+    <p id="lfo_pitch" v="0.964"/>
+    <p id="frequency" v="0.7966"/>
+    <p id="q" v="0.1695"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Air Raid">
+    <p id="octave" v="1"/>
+    <p id="detune" v="0.6023"/>
+    <p id="lfo_rate" v="0.1615"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="lfo_filter" v="0.6684"/>
+    <p id="frequency" v="0.6966"/>
+    <p id="q" v="0.3199"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.7327"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.7642"/>
+  </Preset>
+  <Preset name="Two Tone Alarm">
+    <p id="osc1_wave" v="2"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_wave" v="2"/>
+    <p id="lfo_rate" v="0.5268"/>
+    <p id="lfo_pitch" v="0.9249"/>
+    <p id="frequency" v="0.7288"/>
+    <p id="q" v="0.1695"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Klaxon">
+    <p id="osc1_wave" v="3"/>
+    <p id="pulse_width" v="0.7"/>
+    <p id="detune" v="0.6362"/>
+    <p id="filter_drive" v="0.9286"/>
+    <p id="lfo_wave" v="1"/>
+    <p id="lfo_rate" v="0.4845"/>
+    <p id="lfo_pitch" v="0.8816"/>
+    <p id="filter_type" v="2"/>
+    <p id="separation" v="0.2"/>
+    <p id="frequency" v="0.6229"/>
+    <p id="q" v="0.4614"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Alarm Clock">
+    <p id="osc1_wave" v="0"/>
+    <p id="osc2_wave" v="2"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0.35"/>
+    <p id="lfo_wave" v="2"/>
+    <p id="lfo_rate" v="0.9076"/>
+    <p id="lfo_pitch" v="0.7742"/>
+    <p id="frequency" v="0.8288"/>
+    <p id="q" v="0.1695"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.6463"/>
+    <p id="env1_r" v="0.3726"/>
+    <p id="triggering" v="2"/>
+    <p id="gate_time" v="0.4398"/>
+    <p id="tempo" v="0.4093"/>
+  </Preset>
+  <Preset name="Red Alert">
+    <p id="osc1_wave" v="2"/>
+    <p id="detune" v="0.5538"/>
+    <p id="filter_drive" v="0.8571"/>
+    <p id="lfo_wave" v="1"/>
+    <p id="lfo_rate" v="0.4672"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.7288"/>
+    <p id="q" v="0.3199"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Falling Siren">
+    <p id="osc1_wave" v="0"/>
+    <p id="osc2_wave" v="2"/>
+    <p id="osc_balance" v="0.3"/>
+    <p id="lfo_wave" v="1"/>
+    <p id="lfo_rate" v="0.4249"/>
+    <p id="lfo_pitch" v="0"/>
+    <p id="frequency" v="0.7773"/>
+    <p id="q" v="0.1695"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Fog Horn">
+    <p id="osc1_wave" v="3"/>
+    <p id="pulse_width" v="0.6"/>
+    <p id="octave" v="0"/>
+    <p id="detune" v="0.6605"/>
+    <p id="filter_drive" v="0.9048"/>
+    <p id="frequency" v="0.6644"/>
+    <p id="q" v="0.3199"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.5498"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.6274"/>
+  </Preset>
+  <Preset name="Laser Shot">
+    <p id="osc1_wave" v="0"/>
+    <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.2857"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.4966"/>
+    <p id="q" v="1"/>
+    <p id="env_amount" v="0.8579"/>
+    <p id="env1_d" v="0.5571"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3916"/>
+    <p id="env2_d" v="0.544"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Zap">
+    <p id="osc1_wave" v="2"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.6966"/>
+    <p id="q" v="0.5376"/>
+    <p id="env_amount" v="0.7806"/>
+    <p id="env1_d" v="0.5571"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.4316"/>
+    <p id="env2_d" v="0.466"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Ray Gun">
+    <p id="osc1_wave" v="2"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_wave" v="1"/>
+    <p id="lfo_rate" v="0.8525"/>
+    <p id="lfo_pitch" v="0"/>
+    <p id="frequency" v="0.7551"/>
+    <p id="q" v="0.4041"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.6619"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.4505"/>
+  </Preset>
+  <Preset name="Phaser Beam">
+    <p id="osc2_wave" v="3"/>
+    <p id="pulse_width" v="0.8"/>
+    <p id="octave" v="3"/>
+    <p id="detune" v="0.5635"/>
+    <p id="lfo_rate" v="0.7861"/>
+    <p id="lfo_filter" v="0.7319"/>
+    <p id="frequency" v="0.6551"/>
+    <p id="q" v="0.6743"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Blaster">
+    <p id="osc1_wave" v="2"/>
+    <p id="interval" v="13"/>
+    <p id="noise_balance" v="0.45"/>
+    <p id="filter_drive" v="0.8571"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.5451"/>
+    <p id="q" v="0.7205"/>
+    <p id="env_amount" v="0.8217"/>
+    <p id="env1_d" v="0.6029"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.4505"/>
+    <p id="env2_d" v="0.5571"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Photon Torpedo">
+    <p id="osc1_wave" v="0"/>
+    <p id="osc2_wave" v="0"/>
+    <p id="osc2_octave" v="1"/>
+    <p id="filter_drive" v="0.2857"/>
+    <p id="lfo_rate" v="0.823"/>
+    <p id="lfo_pitch" v="0.679"/>
+    <p id="frequency" v="0.3966"/>
+    <p id="q" v="1"/>
+    <p id="env_amount" v="0.8907"/>
+    <p id="env1_d" v="0.7243"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.5874"/>
+    <p id="env2_d" v="0.6808"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Ricochet">
+    <p id="osc1_wave" v="0"/>
+    <p id="octave" v="4"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.7551"/>
+    <p id="q" v="0.504"/>
+    <p id="env_amount" v="0.7028"/>
+    <p id="env1_d" v="0.6374"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.5095"/>
+    <p id="env2_d" v="0.616"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Arcade Coin">
+    <p id="osc1_wave" v="2"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_wave" v="2"/>
+    <p id="lfo_rate" v="0.823"/>
+    <p id="lfo_pitch" v="0.9249"/>
+    <p id="frequency" v="0.8551"/>
+    <p id="q" v="0.1199"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.6274"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.4505"/>
+  </Preset>
+  <Preset name="Wind">
+    <p id="noise_balance" v="1"/>
+    <p id="lfo_rate" v="0.2001"/>
+    <p id="lfo_filter" v="0.7208"/>
+    <p id="filter_type" v="2"/>
+    <p id="frequency" v="0.5644"/>
+    <p id="q" v="0.5376"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.7995"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.7398"/>
+  </Preset>
+  <Preset name="Gale">
+    <p id="noise_balance" v="1"/>
+    <p id="lfo_wave" v="5"/>
+    <p id="lfo_rate" v="0.4476"/>
+    <p id="lfo_filter" v="0.7028"/>
+    <p id="frequency" v="0.5814"/>
+    <p id="q" v="0.6242"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.7718"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.7398"/>
+  </Preset>
+  <Preset name="Surf">
+    <p id="noise_balance" v="1"/>
+    <p id="lfo_rate" v="0.1755"/>
+    <p id="lfo_filter" v="0.7575"/>
+    <p id="frequency" v="0.5451"/>
+    <p id="q" v="0.2097"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.7327"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.7642"/>
+  </Preset>
+  <Preset name="Rain">
+    <p id="noise_balance" v="1"/>
+    <p id="lfo_wave" v="5"/>
+    <p id="lfo_rate" v="0.9609"/>
+    <p id="lfo_filter" v="0.7028"/>
+    <p id="filter_type" v="2"/>
+    <p id="frequency" v="0.7773"/>
+    <p id="q" v="0.4041"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.4071"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3482"/>
+    <p id="triggering" v="2"/>
+    <p id="gate_time" v="0"/>
+    <p id="tempo" v="0.9585"/>
+  </Preset>
+  <Preset name="Thunder">
+    <p id="noise_balance" v="1"/>
+    <p id="lfo_wave" v="5"/>
+    <p id="lfo_rate" v="0.7861"/>
+    <p id="lfo_filter" v="0.6684"/>
+    <p id="frequency" v="0.1907"/>
+    <p id="q" v="0.3199"/>
+    <p id="env_amount" v="0.8217"/>
+    <p id="env1_a" v="0.4439"/>
+    <p id="env1_d" v="0.8118"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.7642"/>
+    <p id="env2_d" v="0.7398"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Steam Valve">
+    <p id="noise_balance" v="1"/>
+    <p id="filter_type" v="1"/>
+    <p id="frequency" v="0.7288"/>
+    <p id="q" v="0.3199"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.3556"/>
+    <p id="env1_d" v="0.6808"/>
+    <p id="env1_s" v="0.7"/>
+    <p id="env1_r" v="0.6029"/>
+  </Preset>
+  <Preset name="Engine Hum">
+    <p id="osc1_wave" v="2"/>
+    <p id="octave" v="0"/>
+    <p id="detune" v="0.6847"/>
+    <p id="filter_drive" v="0.8571"/>
+    <p id="lfo_rate" v="0.7962"/>
+    <p id="lfo_filter" v="0.6338"/>
+    <p id="frequency" v="0.6644"/>
+    <p id="q" v="0.4041"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Helicopter">
+    <p id="octave" v="0"/>
+    <p id="noise_balance" v="0.6"/>
+    <p id="frequency" v="0.6551"/>
+    <p id="q" v="0.4041"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.466"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3726"/>
+    <p id="triggering" v="2"/>
+    <p id="gate_time" v="0"/>
+    <p id="tempo" v="0.7865"/>
+  </Preset>
+  <Preset name="Robot Voice">
+    <p id="osc1_wave" v="3"/>
+    <p id="pulse_width" v="0.7"/>
+    <p id="octave" v="1"/>
+    <p id="lfo_wave" v="5"/>
+    <p id="lfo_rate" v="0.7861"/>
+    <p id="lfo_filter" v="0.6965"/>
+    <p id="filter_type" v="2"/>
+    <p id="separation" v="0.35"/>
+    <p id="frequency" v="0.7229"/>
+    <p id="q" v="0.6074"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Computer Talk">
+    <p id="osc1_wave" v="2"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_wave" v="5"/>
+    <p id="lfo_rate" v="0.823"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.8288"/>
+    <p id="q" v="0.1695"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Data Stream">
+    <p id="osc1_wave" v="0"/>
+    <p id="osc2_wave" v="2"/>
+    <p id="octave" v="4"/>
+    <p id="osc_balance" v="0.3"/>
+    <p id="lfo_wave" v="5"/>
+    <p id="lfo_rate" v="0.8385"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.8551"/>
+    <p id="q" v="0.1695"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.4505"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3482"/>
+    <p id="triggering" v="2"/>
+    <p id="gate_time" v="0.0515"/>
+    <p id="tempo" v="0.7675"/>
+  </Preset>
+  <Preset name="Teletype">
+    <p id="noise_balance" v="0.5"/>
+    <p id="lfo_wave" v="5"/>
+    <p id="lfo_rate" v="0.7038"/>
+    <p id="lfo_filter" v="0.6684"/>
+    <p id="filter_type" v="1"/>
+    <p id="frequency" v="0.6551"/>
+    <p id="q" v="0.4614"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.3916"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3137"/>
+    <p id="triggering" v="2"/>
+    <p id="gate_time" v="0"/>
+    <p id="tempo" v="0.8347"/>
+  </Preset>
+  <Preset name="Satellite">
+    <p id="osc1_wave" v="0"/>
+    <p id="octave" v="4"/>
+    <p id="osc_balance" v="0"/>
+    <p id="frequency" v="0.8966"/>
+    <p id="q" v="0.1199"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.5285"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3916"/>
+    <p id="triggering" v="2"/>
+    <p id="gate_time" v="0.2155"/>
+    <p id="tempo" v="0.3071"/>
+  </Preset>
+  <Preset name="Sonar Ping">
+    <p id="osc1_wave" v="0"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="0.6309"/>
+    <p id="frequency" v="0.7288"/>
+    <p id="q" v="0.4614"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7398"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.7243"/>
+    <p id="env2_d" v="0.6808"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Tractor Beam">
+    <p id="osc2_wave" v="2"/>
+    <p id="interval" v="13"/>
+    <p id="lfo_rate" v="0.7038"/>
+    <p id="lfo_pitch" v="0.7395"/>
+    <p id="lfo_filter" v="0.6684"/>
+    <p id="frequency" v="0.6229"/>
+    <p id="q" v="0.5879"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Warp Drive">
+    <p id="octave" v="1"/>
+    <p id="detune" v="0.5877"/>
+    <p id="noise_balance" v="0.35"/>
+    <p id="lfo_wave" v="1"/>
+    <p id="lfo_rate" v="0.323"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="lfo_filter" v="0.7806"/>
+    <p id="frequency" v="0.5814"/>
+    <p id="q" v="0.5376"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.7718"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.7243"/>
+  </Preset>
+  <Preset name="Ghost Theremin">
+    <p id="osc1_wave" v="0"/>
+    <p id="glide_time" v="0.3651"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_rate" v="0.7634"/>
+    <p id="lfo_intro" v="0.2739"/>
+    <p id="lfo_pitch" v="0.6234"/>
+    <p id="frequency" v="0.7551"/>
+    <p id="q" v="0.1695"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.5498"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.6274"/>
+    <p id="triggering" v="0"/>
+  </Preset>
+  <Preset name="Haunted Wail">
+    <p id="osc1_wave" v="0"/>
+    <p id="osc2_wave" v="0"/>
+    <p id="interval" v="8"/>
+    <p id="osc_balance" v="0.45"/>
+    <p id="lfo_rate" v="0.3457"/>
+    <p id="lfo_pitch" v="0.8048"/>
+    <p id="frequency" v="0.6966"/>
+    <p id="q" v="0.3199"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.7503"/>
+    <p id="env1_d" v="0.7398"/>
+    <p id="env1_r" v="0.7398"/>
+  </Preset>
+  <Preset name="Bubbles">
+    <p id="osc1_wave" v="0"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="0"/>
+    <p id="frequency" v="0.7288"/>
+    <p id="q" v="0.504"/>
+    <p id="env_amount" v="0.6684"/>
+    <p id="env1_d" v="0.485"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3916"/>
+    <p id="env2_d" v="0.466"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+    <p id="triggering" v="4"/>
+    <p id="gate_time" v="0.0914"/>
+    <p id="tempo" v="0.7055"/>
+  </Preset>
+  <Preset name="Cave Drip">
+    <p id="osc1_wave" v="0"/>
+    <p id="octave" v="3"/>
+    <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.2381"/>
+    <p id="frequency" v="0.6229"/>
+    <p id="q" v="1"/>
+    <p id="env_amount" v="0.2681"/>
+    <p id="env1_d" v="0.5874"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.6029"/>
+    <p id="env2_d" v="0.485"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Creaking Door">
+    <p id="osc1_wave" v="3"/>
+    <p id="pulse_width" v="1"/>
+    <p id="octave" v="0"/>
+    <p id="osc_balance" v="0"/>
+    <p id="lfo_rate" v="0.2962"/>
+    <p id="lfo_pitch" v="0.8816"/>
+    <p id="filter_type" v="2"/>
+    <p id="frequency" v="0.7551"/>
+    <p id="q" v="0.6743"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_a" v="0.6167"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5684"/>
+  </Preset>
+  <Preset name="Heartbeat">
+    <p id="osc1_wave" v="0"/>
+    <p id="octave" v="0"/>
+    <p id="osc_balance" v="0"/>
+    <p id="frequency" v="0.6229"/>
+    <p id="q" v="0.2583"/>
+    <p id="env_amount" v="0.7575"/>
+    <p id="env1_d" v="0.5285"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3916"/>
+    <p id="env2_d" v="0.4505"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+    <p id="triggering" v="4"/>
+    <p id="gate_time" v="0.1241"/>
+    <p id="tempo" v="0.4765"/>
+  </Preset>
+  <Preset name="Insect Swarm">
+    <p id="octave" v="4"/>
+    <p id="detune" v="0.709"/>
+    <p id="lfo_wave" v="5"/>
+    <p id="lfo_rate" v="0.9544"/>
+    <p id="lfo_pitch" v="0.679"/>
+    <p id="filter_type" v="2"/>
+    <p id="frequency" v="0.7288"/>
+    <p id="q" v="0.4041"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Cicadas">
+    <p id="noise_balance" v="1"/>
+    <p id="lfo_wave" v="2"/>
+    <p id="lfo_rate" v="0.9165"/>
+    <p id="lfo_filter" v="0.683"/>
+    <p id="filter_type" v="2"/>
+    <p id="frequency" v="0.8136"/>
+    <p id="q" v="0.6925"/>
+    <p id="env_amount" v="0.5"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5285"/>
+  </Preset>
+  <Preset name="Noise Riser">
+    <p id="noise_balance" v="1"/>
+    <p id="frequency" v="0.2907"/>
+    <p id="q" v="0.504"/>
+    <p id="env_amount" v="0.906"/>
+    <p id="env1_a" v="0.8386"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.6029"/>
+    <p id="env2_a" v="0.8232"/>
+    <p id="env2_d" v="0.6463"/>
+    <p id="env2_s" v="1"/>
+    <p id="env2_r" v="0.6029"/>
+  </Preset>
+  <Preset name="Pitch Riser">
+    <p id="detune" v="0.5732"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.4229"/>
+    <p id="q" v="0.4614"/>
+    <p id="env_amount" v="0.8579"/>
+    <p id="env1_a" v="0.7327"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.5874"/>
+    <p id="env2_a" v="0.8232"/>
+    <p id="env2_d" v="0.6463"/>
+    <p id="env2_s" v="1"/>
+    <p id="env2_r" v="0.5874"/>
+  </Preset>
+  <Preset name="Downlifter">
+    <p id="detune" v="0.5635"/>
+    <p id="noise_balance" v="0.5"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.3229"/>
+    <p id="q" v="0.4614"/>
+    <p id="env_amount" v="0.8907"/>
+    <p id="env1_d" v="0.7987"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.6463"/>
+    <p id="env2_d" v="0.7987"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Impact Boom">
+    <p id="osc1_wave" v="0"/>
+    <p id="osc2_wave" v="2"/>
+    <p id="octave" v="0"/>
+    <p id="osc_balance" v="0.25"/>
+    <p id="noise_balance" v="0.3"/>
+    <p id="filter_drive" v="0.9048"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.5644"/>
+    <p id="q" v="0.2583"/>
+    <p id="env_amount" v="0.7806"/>
+    <p id="env1_d" v="0.7642"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.7243"/>
+    <p id="env2_d" v="0.5874"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Reverse Swell">
+    <p id="detune" v="0.5586"/>
+    <p id="noise_balance" v="0.15"/>
+    <p id="frequency" v="0.3644"/>
+    <p id="q" v="0.4041"/>
+    <p id="env_amount" v="0.8579"/>
+    <p id="env1_a" v="0.7995"/>
+    <p id="env1_d" v="0.7053"/>
+    <p id="env1_r" v="0.3137"/>
+    <p id="env2_a" v="0.7243"/>
+    <p id="env2_d" v="0.5095"/>
+    <p id="env2_s" v="1"/>
+    <p id="env2_r" v="0.3137"/>
+  </Preset>
+  <Preset name="Noise Snap">
+    <p id="osc1_wave" v="0"/>
+    <p id="octave" v="1"/>
+    <p id="noise_balance" v="0.7"/>
+    <p id="frequency" v="0.5644"/>
+    <p id="q" v="0.3199"/>
+    <p id="env_amount" v="0.8217"/>
+    <p id="env1_d" v="0.5005"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.3916"/>
+    <p id="env2_d" v="0.4316"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+  <Preset name="Gong Hit">
+    <p id="octave" v="1"/>
+    <p id="detune" v="0.549"/>
+    <p id="interval" v="13"/>
+    <p id="lfo_rate" v="0.7211"/>
+    <p id="lfo_filter" v="0.599"/>
+    <p id="frequency" v="0.6551"/>
+    <p id="q" v="0.4041"/>
+    <p id="env_amount" v="0.7575"/>
+    <p id="env1_d" v="0.8332"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.7987"/>
+    <p id="env2_d" v="0.7642"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+    <p id="osc1_special" v="7"/>
+    <p id="osc2_special" v="9"/>
+  </Preset>
+  <Preset name="Falling Star">
+    <p id="osc1_wave" v="0"/>
+    <p id="octave" v="4"/>
+    <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.2857"/>
+    <p id="lfo_wave" v="3"/>
+    <p id="lfo_pitch" v="1"/>
+    <p id="frequency" v="0.5966"/>
+    <p id="q" v="1"/>
+    <p id="env_amount" v="0.7806"/>
+    <p id="env1_d" v="0.7529"/>
+    <p id="env1_s" v="0"/>
+    <p id="env1_r" v="0.6808"/>
+    <p id="env2_d" v="0.7398"/>
+    <p id="env2_s" v="0"/>
+    <p id="env2_r" v="0"/>
+  </Preset>
+</OxideBank>

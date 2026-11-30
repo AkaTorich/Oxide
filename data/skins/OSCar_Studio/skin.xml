@@ -1,0 +1,73 @@
+<?xml version='1.0' encoding='utf-8'?>
+<skin name="OSCar Studio" width="1500" height="500">
+  <panel image="panel.png" />
+  <knob image="knob.png" frames="1" />
+  <rotary image="rotary.png" />
+  <button up="button_up.png" down="button_down.png" />
+  <lamp off="lamp_off.png" on="lamp_on.png" />
+  <wheel image="wheel.png" />
+  <display image="display.png" ground="#170504" ink="#ff3a24" />
+  <part id="osc1_wave" x="200.5" y="110.0" w="36.0" h="36.0" />
+  <part id="osc2_wave" x="269.5" y="110.0" w="36.0" h="36.0" />
+  <part id="octave_32" x="180.5" y="194.0" w="8.0" h="8.0" />
+  <part id="octave_16" x="190.5" y="194.0" w="8.0" h="8.0" />
+  <part id="octave_8" x="200.5" y="194.0" w="8.0" h="8.0" />
+  <part id="octave_4" x="210.5" y="194.0" w="8.0" h="8.0" />
+  <part id="octave_2" x="220.5" y="194.0" w="8.0" h="8.0" />
+  <part id="osc2_octave" x="269.5" y="186.0" w="36.0" h="36.0" />
+  <part id="fine_tune" x="200.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="detune" x="269.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="pulse_width" x="338.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="bend_amount" x="407.5" y="110.0" w="36.0" h="36.0" sweep="300" />
+  <part id="mod_pitch" x="407.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="mod_filter" x="407.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="glide_type" x="476.5" y="110.0" w="36.0" h="36.0" />
+  <part id="glide_time" x="476.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="osc_balance" x="545.5" y="110.0" w="36.0" h="36.0" sweep="300" />
+  <part id="noise_balance" x="545.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="volume" x="545.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="lfo_wave" x="683.5" y="110.0" w="36.0" h="36.0" />
+  <part id="lfo_rate" x="683.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="lfo_intro" x="683.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="lfo_pitch" x="614.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="lfo_filter" x="752.5" y="110.0" w="36.0" h="36.0" sweep="300" />
+  <part id="filter_type" x="821.5" y="110.0" w="36.0" h="36.0" />
+  <part id="separation" x="752.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="q" x="821.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="frequency" x="821.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="env_amount" x="890.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="triggering" x="959.5" y="110.0" w="36.0" h="36.0" />
+  <part id="tempo" x="1028.5" y="110.0" w="36.0" h="36.0" sweep="300" />
+  <part id="gate_time" x="1097.5" y="110.0" w="36.0" h="36.0" sweep="300" />
+  <part id="function" x="1166.5" y="110.0" w="36.0" h="36.0" />
+  <part id="env1_a" x="959.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="env2_a" x="959.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="env1_d" x="1028.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="env2_d" x="1028.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="env1_s" x="1097.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="env2_s" x="1097.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="env1_r" x="1166.5" y="186.0" w="36.0" h="36.0" sweep="300" />
+  <part id="env2_r" x="1166.5" y="262.0" w="36.0" h="36.0" sweep="300" />
+  <part id="beat" x="1166.5" y="334.0" w="10.0" h="10.0" />
+  <part id="tune" x="200.5" y="334.0" w="24.0" h="24.0" />
+  <part id="interval" x="269.5" y="334.0" w="24.0" h="24.0" />
+  <part id="osc1" x="338.5" y="334.0" w="24.0" h="24.0" />
+  <part id="osc2" x="407.5" y="334.0" w="24.0" h="24.0" />
+  <part id="voice" x="545.5" y="334.0" w="24.0" h="24.0" />
+  <part id="store" x="614.5" y="334.0" w="24.0" h="24.0" />
+  <part id="seq" x="683.5" y="334.0" w="24.0" h="24.0" />
+  <part id="repeat_event" x="821.5" y="334.0" w="24.0" h="24.0" />
+  <part id="insert" x="890.5" y="334.0" w="24.0" h="24.0" />
+  <part id="delete" x="959.5" y="334.0" w="24.0" h="24.0" />
+  <part id="step_back" x="1028.5" y="334.0" w="24.0" h="24.0" />
+  <part id="step_on" x="1097.5" y="334.0" w="24.0" h="24.0" />
+  <part id="end_edit" x="1063.0" y="333.5" w="26.0" h="20.0" />
+  <part id="bend_wheel" x="72.0" y="162.0" w="24.0" h="132.0" />
+  <part id="mod_wheel" x="128.0" y="162.0" w="24.0" h="132.0" />
+  <part id="octave-" x="78.0" y="306.0" w="24.0" h="24.0" />
+  <part id="octave+" x="122.0" y="306.0" w="24.0" h="24.0" />
+  <part id="space" x="122.0" y="350.0" w="24.0" h="24.0" />
+  <part id="display" x="1333.5" y="185.0" w="221.0" h="46.0" />
+  <part id="preset-" x="1300.0" y="236.0" w="24.0" h="24.0" />
+  <part id="preset+" x="1366.0" y="236.0" w="24.0" h="24.0" />
+</skin>
