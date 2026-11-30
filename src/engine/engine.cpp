@@ -88,7 +88,8 @@ namespace oxide
     {
         hostPlaying_ = playing && bpm > 1.0;
         hostQuarters_ = quarters;
-        hostBpm_ = bpm;
+        if (bpm > 1.0)
+            hostBpm_ = bpm;                     // a host that names no tempo leaves the last one
     }
 
     void Engine::apply (const Event& event)
@@ -238,15 +239,17 @@ namespace oxide
             eventCount_ = kept;
         }
 
-        // the external clock: the host's sixteenths in this block, at their samples
+        // the external clock: the host's sixteenths in this block, at their samples. While the host stands still
+        // the clock runs on by itself at the host's tempo: a voice that waits for the clock (TRIGGERING at EXT, TEMPO
+        // at its left end) would be silent when tried with the host stopped, and looks broken then
         bool keys = eventCount_ > 0;
-        if (hostPlaying_)
         {
+            double& quarters = hostPlaying_ ? hostQuarters_ : freeQuarters_;
             const double perSample = hostBpm_ / 60.0 / sampleRate_ * cal::kPulsesPerQuarter;
-            const double start = hostQuarters_ * cal::kPulsesPerQuarter, end = start + perSample * n;
+            const double start = quarters * cal::kPulsesPerQuarter, end = start + perSample * n;
             for (double next = std::ceil (start - 1.0e-9); next < end; next += 1.0)
                 add (std::clamp ((int) std::floor ((next - start) / perSample), 0, n - 1), kPulse, (long long) next);
-            hostQuarters_ += perSample * n / cal::kPulsesPerQuarter;
+            quarters += perSample * n / cal::kPulsesPerQuarter;
         }
 
         // nothing sounds, no key came and the tail has run out: nothing is computed, the clocks only move on

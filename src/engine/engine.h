@@ -120,5 +120,6 @@ namespace oxide
         int oversample_ = 2, quietBlocks_ = kQuietBlocks;
         bool hostPlaying_ = false;
         double hostQuarters_ = 0.0, hostBpm_ = 120.0;
+        double freeQuarters_ = 0.0;             // where the clock stands while the host does not play
     };
 }

@@ -1,0 +1,513 @@
+# name, the stamp of its knobs, and with VOLUME all the way up: the loudest 200 ms (LUFS), the peak (dB of full scale), the share above 2 kHz (dB), seconds until it is heard
+Oxide Bass	80790cf24f	-7.44	3.89	-23.10	0.00
+Basalt	2f2ee76df9	-5.40	2.77	-27.60	0.00
+Iron Floor	efab251ad1	0.51	7.04	-28.40	0.00
+Undertow	d5cd723992	-5.22	4.01	-28.90	0.00
+Tar Pit	5bd0828107	0.41	6.83	-23.60	0.00
+Cellar Door	4afe610d38	-1.75	5.44	-21.00	0.00
+Bedrock	061d77ea93	-3.54	4.89	-30.90	0.00
+Low Saw Drive	8ee4d3093e	5.08	6.89	-23.30	0.00
+Pulse Bass	3c7844157f	-3.27	5.91	-19.70	0.00
+Fifth Bass	16dd375d28	-6.50	3.79	-23.00	0.00
+Octave Jump	b7be06afbe	-2.12	4.89	-21.00	0.00
+Bowed Bass	8b1c821da8	-5.10	4.55	-26.40	0.00
+Reese Oxide	7f922fcace	1.87	6.56	-32.30	0.00
+Wide Reese	33f4acd9c5	1.74	6.72	-26.20	0.00
+Band Bass	a2734e83a8	-3.26	3.13	-23.20	0.00
+Nasal Floor	1e1de20aad	-0.68	5.34	-24.30	0.00
+Deep Sine	59d611d79c	-1.30	1.12	-54.10	0.00
+Sub Square	4a40298835	-6.95	-2.52	-53.10	0.00
+Thirty-Two Feet	cf7c12032e	-9.25	-4.13	-50.40	0.00
+Velvet Low	fa538b6fb9	-6.04	-2.14	-54.70	0.00
+Hollow Earth	d2e3a57564	-4.09	1.27	-39.80	0.00
+Cave Hum	062cca90be	-10.68	-2.92	-57.80	0.00
+Soft Thump	50fcb8c616	-13.34	-7.42	-49.00	0.00
+Pillow Bass	94d8b3d69d	-9.00	-3.51	-46.80	0.00
+Muted Pick	512b1d7486	-10.81	4.09	-17.00	0.00
+Thump	ffd034ce6b	-9.79	-2.38	-41.60	0.00
+Rubber	aa98203531	-0.36	4.45	-22.60	0.00
+Slap Floor	f882d9a81d	-6.73	3.72	-15.70	0.00
+Knock Bass	4f7f792506	-10.49	2.59	-15.10	0.00
+Sequence Bass	6c0017c4e3	-9.91	4.79	-8.50	0.00
+Short Fuse	1170f7053f	-7.97	5.26	-16.00	0.00
+Stab Bass	74257b4447	-10.43	4.65	-14.60	0.00
+Wooden Bass	8c7ad14436	-9.68	3.37	-14.90	0.00
+Click Floor	1942d6116e	-6.65	5.69	-24.80	0.00
+Growl	0b8488b329	5.12	6.81	-33.30	0.00
+Rasp	476a87817f	7.06	6.87	-24.30	0.00
+Overdriven Floor	d8724cd20f	4.38	7.23	-24.60	0.00
+Rusted Chain	f6de7aa89f	2.74	7.11	-22.90	0.00
+Engine Room	69ac7ec43c	6.34	6.81	-31.40	0.00
+Snarl	0f04678556	6.36	6.95	-24.40	0.00
+Distant Diesel	8c5f6ecdbb	-7.49	-2.95	-33.50	0.00
+Strong Low	2dd68c5315	-8.27	3.74	-25.60	0.00
+Double Pulse Bass	19ca45942e	-0.04	6.10	-28.70	0.00
+Organ Pedal	2e69091703	-4.49	0.27	-26.90	0.00
+Harpsi Low	972f201a01	-4.67	5.95	-17.00	0.00
+Ring Floor	7d01f4c76b	-5.69	2.06	-36.70	0.00
+Bell Bottom	2add263f73	-3.29	5.86	-35.60	0.00
+Gapped Low	dcc268ac0e	-10.02	1.50	-18.70	0.00
+Hollow Wave Bass	d458974a47	-7.99	3.55	-36.90	0.00
+Harsh Floor	b5a570a1ef	-0.87	6.51	-20.40	0.00
+Wobble	00cbcbd61d	2.74	6.57	-31.20	0.00
+Slow Wobble	ca9df759be	-0.10	5.74	-29.00	0.04
+Square Wobble	77c1cbb527	2.66	6.70	-23.80	0.00
+Random Floor	4c598f226c	3.14	6.37	-33.90	0.00
+Glide Bass	2824cc8483	-3.85	5.63	-20.60	0.00
+Slide Floor	fe285a93f3	-4.30	3.16	-15.50	0.00
+Fixed Slide	c17dc5bc0e	-0.70	6.38	-21.20	0.00
+Stepped Slide	8e3b7e7f21	-2.70	5.37	-26.10	0.00
+Breathing Bass	9cbe7c92b2	-1.92	5.85	-31.60	0.00
+Delayed Bite	1674e5219c	-1.63	5.43	-19.20	0.00
+Duo Bass	9ffbf9c6ac	-3.76	4.25	-33.20	0.00
+Duo Root Fifth	cd3eb07bbf	-3.36	5.50	-30.10	0.00
+Pedal Duo	bce79eb8ab	-4.42	-0.18	-36.60	0.00
+Held Low Drone	084514edb5	-3.10	5.82	-34.60	0.02
+Oxide Lead	c039396b5d	-2.96	5.13	-6.00	0.00
+Glide Saw	2aec937317	-1.09	5.63	-3.90	0.00
+Wide Saws	d4eab4c8db	-5.20	3.82	-9.40	0.00
+Screamer	2671e3bc06	8.11	10.93	-9.00	0.00
+Resonant Lead	276d5ae32f	3.26	4.89	-0.80	0.00
+Sunrise Lead	e077599e41	-2.96	4.88	-3.80	0.00
+Copper Wire	aebc6fcf67	1.83	7.68	-7.40	0.00
+Fifth Lead	ab2ae9d28b	-3.18	4.64	-4.80	0.00
+Fourth Lead	60224af535	-2.10	5.16	-4.00	0.00
+Octave Bend	19bc2ce010	-2.53	4.89	-5.40	0.00
+Wailing Saw	30532a4b2f	-0.30	6.64	-2.40	0.00
+Thin Lead	de75e0b671	2.24	5.57	-11.20	0.00
+Square Lead	08a147367a	-2.14	2.51	-9.60	0.00
+PWM Lead	cc4290effd	0.39	4.34	-11.20	0.00
+Narrow Pulse	914fc731d3	-2.40	6.47	-4.70	0.00
+Hollow Lead	f2e94a7dfa	-0.64	4.01	-6.70	0.00
+Clarinet Lead	66489d4c96	-3.98	-3.09	-15.00	0.00
+Oboe Lead	38c63e09f7	-2.27	0.66	-4.20	0.00
+Pulse Swell	f49d8a25bd	0.71	5.93	-4.60	0.02
+Chiptune	3fcf613252	-3.56	-4.52	-8.40	0.00
+Pocket Game	c247348b58	-9.22	-1.98	-4.20	0.00
+Whistle Lead	6945496c3d	-6.84	-3.35	-11.40	0.00
+Mellow Lead	62eb9bd375	-7.59	-2.27	-16.30	0.00
+Flute Lead	e7c90394cc	-9.19	-5.93	-21.90	0.00
+Breath Lead	d397a8b4f9	-0.61	5.24	-6.90	0.00
+Ocarina	26b61cf267	-8.41	-6.39	-14.60	0.00
+Glass Whistle	bc602257a9	-7.87	-3.27	-3.30	0.00
+Soft Sine Lead	042cf0fddb	-4.02	-2.51	-26.30	0.00
+Night Flight	67b18063a5	-6.20	-0.85	-9.70	0.00
+Wah Lead	8e68563a2f	3.70	6.47	-7.80	0.00
+Singing Lead	c95c463066	-0.84	4.84	-2.30	0.00
+Formant Sweep	fc0413fb60	-0.89	4.55	-1.70	0.00
+Vowel Lead	de223e1c9c	0.76	6.01	-3.90	0.00
+Talking Lead	8c6250a734	1.28	4.89	-7.90	0.00
+Envelope Mouth	0b9f5083af	3.16	6.50	-3.10	0.00
+Peaking Lead	be68867da6	5.38	9.14	-10.50	0.00
+High Pass Lead	cb470c14cb	-3.50	3.64	-2.60	0.00
+Strong Lead	df1fd95943	-0.87	5.43	-1.50	0.00
+Strong Glide	afcdf53716	-6.45	0.13	-2.70	0.00
+Harpsi Lead	99928f4be6	-3.68	4.48	-2.70	0.00
+Organ Lead	2beb8daac2	-0.69	1.87	-6.20	0.00
+Double Pulse Lead	176fe4115d	2.00	6.63	-3.40	0.00
+Random Lead	92bfd16f8d	-7.67	-0.98	-15.30	0.00
+Ring Lead	a45b028562	-4.78	-0.67	-2.40	0.00
+Gapped Lead	80895fd47e	-2.96	4.43	-2.80	0.00
+Hollow Wave Lead	d64cfe0d86	-5.42	-0.58	-2.30	0.00
+Harsh Lead	78e0f31a27	5.77	8.49	-2.50	0.00
+Bell Lead	b7a205ae7b	-8.47	-1.30	-7.90	0.00
+Trill Lead	02e623802d	-7.37	-0.57	-6.90	0.00
+Minor Third Trill	8ecb696a00	-2.29	5.10	-5.40	0.00
+Gliss Lead	28fe761094	-7.31	-0.58	-6.90	0.00
+Fixed Glide Lead	53bd9b35d7	-1.90	5.33	-4.30	0.00
+Legato Glide	bd82839a25	0.44	6.39	-5.90	0.00
+Stairway Glide	6d49bd2f7f	-0.59	4.22	-8.00	0.00
+Duo Fifths	e18d6a4c49	-3.38	4.90	-10.70	0.00
+Duo Harmony	b8ece72c4e	-3.24	4.40	-15.60	0.00
+Duo Whistles	d20267c773	-6.32	-1.33	-22.90	0.00
+Duo Strong	8f0b9f9509	-6.04	1.57	-9.60	0.00
+Distorted Lead	c7872d2617	8.80	9.23	-10.30	0.00
+Hard Sync Feel	d45e087f5a	8.62	12.52	-1.80	0.00
+Laser Lead	f3e0432b2d	1.78	6.28	-3.40	0.00
+Acid Lead	b5e1d840fe	4.87	8.80	-5.10	0.00
+Noise Lead	b2a45e379c	0.52	6.42	-4.70	0.00
+Bitter Lead	a4ca0d7ac8	5.90	9.11	-6.80	0.00
+Oxide Brass	a4d5d229f0	-3.96	2.93	-8.70	0.00
+Horn	8219198cf4	-1.27	2.35	-11.80	0.00
+Trumpet	3426725782	0.32	5.93	-7.00	0.00
+Low Brass	70429a1bcc	-5.89	3.17	-19.90	0.00
+Brass Stab	9213b12528	-8.48	3.05	-8.00	0.00
+Swell Brass	573d2a1399	-3.04	3.88	-7.70	0.06
+Muted Brass	56e8e5d95e	-3.23	4.01	-1.40	0.00
+Fifth Brass	68b5e98085	-4.67	2.97	-7.00	0.00
+Bright Brass	5714246225	5.55	8.38	-8.90	0.00
+Tuba	221aca5110	-11.01	-1.69	-27.50	0.00
+Brass Fall	255f950257	-3.18	3.79	-7.70	0.00
+Synth Horns	842b378d8d	1.76	5.23	-9.60	0.00
+French Horn	b06b1698f6	-6.40	-1.05	-17.40	0.00
+Trombone	4e27e50940	-5.36	3.91	-20.50	0.00
+Flugel	4123b74a13	-4.23	-2.71	-15.00	0.00
+Sax Section	dd8ae9b2b1	-5.12	3.90	-0.90	0.00
+Brass Choir	a7bba85122	-4.98	3.21	-9.90	0.02
+Punch Section	c37cddc340	-0.52	6.88	-9.30	0.00
+Sforzando	5490cd979b	-10.11	1.98	-6.60	0.00
+Strong Brass	15edab736d	-3.88	1.97	-6.40	0.00
+Pulse Brass	654c28dfa1	0.61	5.49	-8.50	0.00
+Distant Fanfare	3053c6f07b	-4.87	0.94	-9.30	0.00
+Bugle	8a41f47c9d	-2.85	1.80	-6.80	0.00
+Growl Brass	ac6ce78a3e	5.05	7.45	-8.80	0.00
+Duo Brass	70ec136605	-3.93	3.70	-18.40	0.00
+Slow Horns	aba0862baf	-1.07	3.46	-10.30	0.04
+Harmon Mute	d2ff71f18d	-2.92	1.02	-1.00	0.00
+Brass Swell Duo	5f29303a00	-4.00	3.53	-18.70	0.04
+Cornet	bb0266684c	-2.17	3.41	-8.40	0.00
+Hard Brass	6ccf5201ba	6.69	11.10	-9.40	0.00
+Velvet Horns	039cca878e	-4.15	-0.14	-16.40	0.02
+Eighties Brass	0ce5031c24	-4.20	4.30	-7.90	0.00
+Full Organ	7016e851b0	-0.18	2.75	-5.10	0.00
+Organ	017456196a	-1.48	-0.98	-11.20	0.00
+Organ Sixteen	aa5b89c043	-4.48	-1.49	-27.50	0.00
+Rotary Organ	08f16e2b92	-8.35	-4.00	-6.90	0.00
+Chapel Organ	e8bdde110e	-0.33	4.80	-22.40	0.00
+Percussive Organ	2bb1f2da35	-0.93	1.60	-5.40	0.00
+Combo Organ	4c623142af	-4.55	-1.39	-5.80	0.00
+Reed Organ	e0bb70d99b	-2.50	5.30	-6.00	0.00
+Clav	f44140410e	-2.16	3.77	-5.40	0.00
+Funk Clav	4fc896304f	-8.89	0.14	-2.00	0.00
+Electric Piano	afbb135fcc	-6.76	-1.09	-10.00	0.00
+Tine Piano	7f33e2dfbc	-9.62	-2.99	-11.80	0.00
+Harpsichord	67398ee3a0	-7.47	2.98	-2.80	0.00
+Lute Keys	08bf471f69	-3.92	6.34	-0.80	0.00
+Toy Piano	c2988d59dc	-8.52	-1.98	-8.10	0.00
+Upright Synth	fd919b7d20	-6.31	1.57	-9.50	0.00
+Honky Keys	6d7647fdae	-4.85	2.97	-9.50	0.00
+Dulcimer	1528ee3462	-5.82	4.14	-6.00	0.00
+Vibes	ec56096297	-8.97	-3.56	-10.90	0.00
+Bell Keys	0dced31c34	-6.50	5.01	-19.90	0.00
+Celesta	1e1b497176	-6.30	-4.49	-5.60	0.00
+Glockenspiel	45c41f7e35	-8.38	-1.49	-6.40	0.00
+Music Box	7fb0a6990b	-9.62	-3.98	-7.90	0.00
+Ring Mallet	7d20fb0220	-10.08	-1.57	-4.60	0.00
+Wood Mallet	0be55a306a	-6.55	-0.85	-4.60	0.00
+Steel Drum	7f6baff77e	-7.13	2.86	-2.30	0.00
+Reed	1af064e1fc	-2.50	5.30	-6.00	0.00
+Pipe	d8fd92551c	-5.83	-0.95	-15.80	0.00
+Accordion	303fe76343	-2.14	5.55	-7.20	0.00
+Harmonium	a91a2968be	-3.33	3.41	-10.20	0.00
+Duo Organ	daef6fc537	-10.59	-5.63	-14.00	0.00
+Duo Piano	1897a52837	-8.79	-1.51	-31.50	0.00
+Pluck	29b39c9f9f	-6.81	3.44	-7.00	0.00
+Resonant Pluck	16d32844ce	-2.77	3.18	-2.10	0.00
+Reverse Pluck	1d3f9860fe	-4.00	2.43	-16.00	0.00
+Bright Pluck	1bd0515f74	-8.72	3.72	-4.50	0.00
+Dark Pluck	23be78b0ee	-5.77	1.87	-10.50	0.00
+Snap Pluck	90ee3f9b2e	-8.08	3.86	-6.90	0.00
+Rubber Pluck	db83fffb74	-4.23	-1.21	-5.10	0.00
+Squelch Pluck	7fe1b1d3ef	-2.36	6.82	-5.70	0.00
+Two Stage Pluck	a725184588	-6.98	2.87	-7.10	0.00
+Hollow Pluck	4b0c56b4c9	-6.32	3.43	-7.20	0.00
+Pulse Pluck	fca6f28655	-5.09	5.88	-5.00	0.00
+Glass Pluck	921f6ac0c5	-4.81	2.97	-2.10	0.00
+Harp	bf49bb304d	-10.12	-1.88	-14.50	0.00
+Koto	18a69acbd3	-2.65	6.58	-3.70	0.00
+Guitar	baa5eb7849	-3.70	6.05	-4.60	0.00
+Banjo	43a6a8dbde	-8.19	5.97	-3.60	0.00
+Pizzicato	4f839a8bd1	-13.92	-1.18	-7.50	0.00
+Sitar Pluck	6a7fdcb67b	-8.76	2.71	-0.20	0.00
+Shamisen	65242693cc	-8.61	0.77	-2.40	0.00
+Mandolin	0097a72598	-8.40	2.83	-5.10	0.00
+Nylon Pluck	e00840be86	-10.98	-1.62	-14.30	0.00
+Bass Guitar Pluck	7ccc6773d6	-4.98	5.94	-23.70	0.00
+Kalimba	6a3ada96dc	-11.34	-4.08	-8.40	0.00
+Marimba	f273c95edd	-1.34	5.69	-10.60	0.00
+Wooden	a8f266e657	-11.41	-0.28	-2.50	0.00
+Water Drop	6a59207249	-9.64	2.28	-18.10	0.00
+Bubble Pluck	a7a209c5ce	-5.48	2.96	-1.50	0.00
+Glass Drop	e38b9727ce	-2.10	6.05	-4.00	0.00
+Ring Pluck	460e0391e1	-11.47	1.30	-2.60	0.00
+Tuned Block	e455b86092	-8.32	0.60	-1.20	0.00
+Double Pulse Pluck	853db740b9	-3.69	5.68	-3.40	0.00
+Harpsi Pluck	30e111b683	-2.76	6.90	-4.20	0.00
+Strong Pluck	df0c3fc214	-7.43	2.81	-2.10	0.00
+Organ Pluck	f6fd9d7d5a	-3.73	4.52	-4.40	0.00
+Random Pluck	c39d051623	-7.62	1.34	-1.80	0.00
+Gapped Pluck	622e3c4245	-10.17	0.88	-2.20	0.00
+Hollow Wave Pluck	726543ac41	-11.29	0.13	-2.70	0.00
+Harsh Pluck	53b4547162	-7.08	4.47	-2.90	0.00
+Echo Pluck	ff4b4261a4	-9.11	3.79	-4.80	0.00
+Tremolo Pluck	92a560ec4b	-11.29	-4.55	-10.90	0.00
+Delayed Pluck	c76c33eed8	-3.40	4.27	-9.40	0.00
+Pitch Drop Pluck	16c477d0fc	-9.18	3.99	-5.50	0.00
+Glide Pluck	a65511ffd4	-7.12	4.61	-3.80	0.00
+Duo Pluck	b0f65e8fba	-7.33	4.65	-9.10	0.00
+Duo Koto	9ed85f2cf9	-4.41	6.03	-8.20	0.00
+Noise Pluck	841ae95480	-4.25	5.49	-2.20	0.00
+Fifth Pluck	aa904903fd	-7.43	4.56	-4.30	0.00
+Octave Pluck	1d2712a998	-6.23	4.84	-6.70	0.00
+Oxide Pad	47cd9346ee	-3.55	4.20	-10.00	0.18
+PWM Pad	91b08d0d36	0.24	5.14	-17.20	0.14
+Fifth Pad	7cb35d2d0a	-3.76	3.73	-11.30	0.12
+Slow Swell	b6004bd15d	-2.56	4.90	-9.40	0.56
+Sweep Pad	ef42a964ec	4.11	6.69	-4.90	0.10
+Warm Blanket	7680574e4c	-3.14	-0.13	-28.30	0.20
+Wide Strings	d0557786ca	-5.75	2.18	-15.20	0.18
+Solo Strings	2ef01395f9	-9.14	4.33	-2.90	0.08
+Cello Drone	30edb3ebd0	-3.68	2.99	-42.30	0.06
+Velvet Fog	6df04d3223	-2.71	1.23	-24.50	0.24
+Vowel Pad	d32e918de4	3.90	5.27	-12.40	0.14
+Choir	02709838a2	-0.84	3.87	-13.30	0.12
+Breathing Choir	8c7cd8932b	1.64	5.87	-8.00	0.22
+Distant Voices	30ae515e37	-2.20	5.15	-5.00	0.16
+Ooh Pad	8e43d88a4a	0.67	2.81	-23.10	0.12
+Aah Pad	69f9256540	-2.52	4.26	-6.20	0.14
+Glass Pad	2a2fb46427	-1.38	2.14	-25.00	0.12
+Crystal Field	137c5fb532	-5.37	-1.43	-7.00	0.22
+Ring Pad	b9ec1d65b7	-3.84	1.11	-6.70	0.12
+Gapped Choir	89bfb3f24e	-7.68	-1.62	-11.00	0.28
+Hollow Wave Pad	8770fbefd6	0.42	4.37	-7.40	0.42
+Steel Sky	3775ee01d1	-10.11	-5.99	-2.80	0.08
+Organ Pad	6849721ad8	-9.72	-5.32	-9.90	0.12
+Harpsi Pad	7433ae4bdf	-4.56	2.89	-13.40	0.16
+Twin Pulse Pad	2e000c1578	0.66	5.67	-13.40	0.28
+Dark Drone	04ebc0bbb2	-6.08	1.68	-50.20	0.26
+Deep Space	19ce407747	0.89	6.26	-29.90	0.40
+Ocean Floor	5000d7c925	-0.12	3.21	-43.70	0.30
+Storm Front	8872b5dd39	3.61	6.49	-16.20	0.32
+Noise Wash	bbcfaecc2f	2.89	6.46	-7.10	0.32
+Haunted Hall	3f0e64c2c5	-4.71	-0.66	-25.50	0.22
+Separation Sweep	bb73591974	0.92	3.65	-22.90	0.14
+Pulse Tide	3f175734df	0.59	6.32	-15.60	0.22
+Hold Drone	813c09638b	-0.10	6.28	-26.30	0.18
+Duo Pad	29f2cea6d5	-2.95	3.17	-23.10	0.14
+Duo Strings	69f25e6592	-4.65	1.43	-23.90	0.06
+Duo Hold Choir	291e421866	0.85	5.84	-18.60	0.22
+Tanpura	aecfa1440b	-5.99	5.88	-14.40	0.00
+Bagpipe Drone	667a2a6e23	-0.67	5.98	-28.20	0.02
+Singing Filter Pad	4b961ddae7	2.36	4.32	-23.50	0.10
+Whistling Wind	3da35dfa3f	0.40	4.11	-16.30	0.22
+Resonant Sky	131b6a92e9	5.21	6.48	-7.00	1.06
+Air Pad	fadde0a779	-7.47	0.09	-6.40	0.20
+Silver Lining	c98ae740cd	-5.32	2.39	-9.00	0.16
+Morning Mist	4acf0bf1f5	-5.35	-1.05	-17.50	0.34
+Halo	b08a954ad1	-1.33	2.32	-10.10	0.22
+Polar Light	a6fa9aa85c	2.61	6.38	-12.30	0.26
+Dawn Chorus	ee5e8b3ce7	-6.55	-1.57	-18.30	0.22
+Siren	b600f5bde5	-3.38	0.17	-13.70	0.00
+Air Raid	7dee957c7a	-4.17	5.08	-26.50	0.12
+Two Tone Alarm	ec52ff5542	-3.62	-3.12	-8.90	0.00
+Klaxon	e6265884aa	4.48	6.68	-7.20	0.00
+Alarm Clock	cafeb31fda	-4.95	-3.02	-11.00	0.00
+Red Alert	043d25db65	7.62	6.85	-12.80	0.00
+Falling Siren	857ab9dc1b	-6.00	-3.74	-15.80	0.00
+Fog Horn	373d8266c9	2.97	6.89	-47.60	0.02
+Laser Shot	a4de6afa5d	-4.93	0.13	-0.00	0.00
+Zap	ba3fe2a1d8	-7.59	-1.00	-3.00	0.00
+Ray Gun	90ae86a69d	-4.75	1.81	-3.80	0.00
+Phaser Beam	4897394384	4.15	7.34	-3.40	0.00
+Blaster	be27991084	1.07	7.85	-5.90	0.00
+Photon Torpedo	5fdc8ffd74	2.04	1.70	-0.10	0.00
+Ricochet	854b437a1d	-1.70	2.54	-6.00	0.00
+Arcade Coin	838956cfce	-9.63	-4.74	-9.00	0.00
+Wind	6e39a29b8f	-2.24	-0.06	-5.90	0.48
+Gale	651c64839f	-2.06	0.64	-8.70	0.18
+Surf	d174c663b8	-3.91	0.47	-1.60	0.42
+Rain	c639078e79	-5.50	-0.92	-0.60	0.00
+Thunder	b8cd14cc27	-7.29	-1.20	-2.30	0.00
+Steam Valve	aac1bd0ba4	-12.20	-3.11	-0.50	0.00
+Engine Hum	48d9eec421	2.05	6.89	-46.40	0.00
+Helicopter	e0f28734e0	-9.89	3.17	-33.50	0.00
+Robot Voice	78b2529e93	-2.39	5.43	-10.40	0.00
+Computer Talk	cb34963253	-3.69	-2.58	-8.90	0.00
+Data Stream	885f6f423a	-11.43	-4.82	-7.60	0.00
+Teletype	0dcb568a6f	-8.05	3.92	-4.80	0.00
+Satellite	9a634fabb2	-2.19	4.07	-11.30	0.00
+Sonar Ping	0fa7867f47	-10.53	-6.36	-13.30	0.00
+Tractor Beam	56234eb31a	2.90	6.45	-9.40	0.00
+Warp Drive	f1f051d155	0.47	6.29	-20.00	0.28
+Ghost Theremin	96aa07055c	-9.49	-7.13	-28.70	0.02
+Haunted Wail	823a08d038	-6.20	-1.11	-23.00	0.14
+Bubbles	70dedb1384	-3.46	3.75	-23.50	0.00
+Cave Drip	53ed6d683b	-7.46	-0.47	-11.00	0.00
+Creaking Door	bbf5e802ef	-0.93	3.66	-29.10	0.04
+Heartbeat	49787b9293	-13.65	0.01	-34.40	0.00
+Insect Swarm	f011118fac	-3.48	1.43	-0.00	0.00
+Cicadas	30c9ed1712	2.75	4.15	-0.10	0.00
+Noise Riser	57cfc443c2	0.28	2.94	-1.00	0.64
+Pitch Riser	a1d4d901a2	1.71	6.20	-6.90	0.08
+Downlifter	7e77bfc1e5	-0.33	5.23	-2.00	0.00
+Impact Boom	baa6f14a91	-0.49	5.80	-40.60	0.00
+Reverse Swell	79f2ffc9a8	-1.88	5.72	-6.10	0.14
+Noise Snap	fd1cea8071	-5.54	5.65	-7.00	0.00
+Gong Hit	5e685868c2	-6.25	3.77	-12.20	0.00
+Falling Star	312d121811	-4.19	-4.85	-0.10	0.00
+Oxide Arp	fdc0b58633	-5.23	5.29	-4.30	0.00
+Rising Steps	aae09af0cc	-5.37	4.48	-6.20	0.00
+Falling Steps	b4f4481f9e	-7.40	4.80	-4.80	0.00
+Up And Down	d2df32f4f1	-5.64	5.21	-8.30	0.00
+Bright Sixteenths	bb68212d80	-9.42	-3.32	-9.00	0.00
+Triplet Arp	a379f88666	-6.77	5.47	-7.30	0.00
+Eighth Note Arp	430966e763	-8.30	4.05	-7.60	0.00
+Thirty-Second Run	c48f9c79e6	-9.08	0.91	-6.50	0.00
+Glass Arp	ef6f656bb5	-8.84	-0.78	-7.90	0.00
+Pulse Width Arp	e0ab3d4860	-5.30	4.83	-7.70	0.00
+Fifths Arp	a59469f029	-8.19	4.35	-4.60	0.00
+Octave Arp	9f0d0c3393	-7.52	4.40	-8.00	0.00
+Legato Arp	28145853f6	-1.53	4.87	-12.80	0.00
+Gliss Arp	48045344d1	-3.06	0.31	-17.10	0.00
+Portamento Arp	e75cba15b8	1.12	6.31	-4.40	0.00
+Filter Pulse Arp	5c403a5f1d	2.96	6.98	-5.30	0.00
+Volume Pulse Arp	0f577d6869	-1.18	5.18	-15.30	0.00
+Smooth Runner	3889bc75c4	-8.17	1.59	-12.20	0.00
+Slide Ladder	c24df291b4	-9.23	2.14	-3.30	0.00
+Wobble Arp	c0915576e6	-3.23	5.52	-6.70	0.00
+Memory Arp	e7d736b861	-7.05	4.94	-4.30	0.00
+Memory Down	98b0a8c462	-11.69	1.23	-5.30	0.00
+Memory Bounce	0de235e570	-4.74	5.66	-4.80	0.00
+Held Arp	daa9ebf162	-11.03	2.33	-10.50	0.00
+Endless Arp	7f5617fcaf	-3.29	5.47	-7.10	0.00
+Memory Bells	260adc5e2c	-6.49	1.47	-5.30	0.00
+Memory Bass	9880c4006a	-10.46	4.59	-9.90	0.00
+Memory Glide	06e160cb21	-2.96	5.31	-4.10	0.00
+Bass Arp	0d511f5f15	-9.88	4.51	-10.70	0.00
+Rolling Arp Bass	333cbe4bf7	-11.84	1.64	-10.30	0.00
+Sub Arp	3f69b201fe	-3.49	3.97	-40.10	0.00
+Octave Bass Arp	a0a20419cd	-10.40	4.09	-7.10	0.00
+Pulse Bass Arp	cd5c4c0a68	-9.17	4.86	-6.30	0.00
+Squelch Arp	fa4b0c7401	2.51	7.73	-8.60	0.00
+Deep Arp	92119a3800	-7.20	5.14	-11.50	0.00
+Funky Arp	e7fc63e8a7	-10.87	0.07	-4.90	0.00
+Music Box Arp	71504b2153	-10.87	-3.96	-16.70	0.00
+Harp Arp	9369b3e389	-8.35	3.06	-10.90	0.00
+Marimba Arp	9169665cdf	-7.72	-1.49	-4.80	0.00
+Harpsichord Arp	7ca4613777	-8.52	2.83	-4.20	0.00
+Organ Arp	c2cc504a0f	-1.58	1.87	-9.30	0.00
+Celesta Arp	71fec18c41	-11.12	-7.44	-11.50	0.00
+Steel Arp	26c77289a6	-10.05	2.51	-5.30	0.00
+String Arp	7bcdda4803	-8.25	0.32	-15.30	0.00
+Random Filter Arp	572642bbb7	-4.31	5.29	-6.70	0.00
+Ring Arp	99373fb8be	-7.22	1.72	-4.20	0.00
+Strong Arp	e9ee042e0e	-7.02	2.91	-3.20	0.00
+Double Pulse Arp	44982324ae	-5.74	5.40	-4.50	0.00
+Random Wave Arp	34d8231dba	-3.20	3.36	-3.90	0.00
+Gapped Arp	34c3d2ab08	-8.87	3.85	-2.40	0.00
+Harsh Arp	542b002712	1.59	6.61	-1.40	0.00
+Tick Arp	bb4e410fdb	-10.61	0.08	-1.40	0.00
+Trill Arp	e329b27c23	-8.01	4.75	-9.00	0.00
+Vibrato Arp	4947210eaa	-10.84	1.61	-12.00	0.00
+Singing Arp	42de71b922	-5.70	0.63	-23.70	0.00
+Laser Arp	e67842fd77	-5.36	1.90	-3.10	0.00
+Synced Arp	24a6b91168	-7.16	5.00	-4.10	0.08
+Synced Eighths	78dd6d06e0	-7.62	5.57	-6.20	0.20
+Synced Dotted	8b4db8e363	-9.91	4.36	-7.30	0.30
+Synced Quarters	6938d08a7d	-8.95	3.93	-5.70	0.40
+Synced Memory	02634467be	-5.61	5.71	-5.30	0.08
+Synced Bass Arp	5f146940e3	-8.58	4.93	-10.90	0.10
+Synced Filter Steps	6e5e6964a2	3.32	6.89	-5.20	0.00
+Synced Legato	b4e21e0b90	-1.37	4.78	-13.50	0.00
+Psy Rolling Bass	f86f24986a	-7.09	5.48	-17.40	0.00
+Psy Tight Bass	3a488842fe	-12.71	0.63	-16.00	0.00
+Psy Sub Bass	a6e86aa174	-5.99	5.26	-35.60	0.00
+Night Bass	ab801c3cd4	-10.75	2.91	-10.10	0.00
+Full On Bass	92162f78f4	-2.54	5.82	-19.20	0.00
+Morning Bass	471e074885	-10.27	1.14	-15.30	0.00
+Dark Roll	053d768b46	-3.81	5.77	-24.60	0.00
+Forest Bass	6f2e0021e6	-9.11	3.66	-8.70	0.00
+Goa Bass	45d76f20b2	-2.47	5.71	-16.10	0.00
+Gallop Bass	ce470ead9e	-6.44	5.55	-19.90	0.00
+Punch Bass	e03f809087	-3.37	5.93	-22.40	0.00
+Rubber Roll	e915b0d1a4	-10.55	-2.80	-17.10	0.00
+Clicky Bass	de17dd7f29	-5.75	5.70	-22.70	0.00
+Pluck Roll	8675f6ad17	-5.64	5.28	-9.10	0.00
+Synced Roll	f564533447	-8.34	5.36	-17.10	0.30
+Twin Roll	d0e47791e4	-11.16	3.05	-13.10	0.00
+Psy Squelch	46659b7bb9	-4.34	5.69	-11.10	0.00
+Acid Line	f06773fa34	-1.28	6.29	-15.10	0.00
+Formant Acid	d2be4daa8c	-6.95	0.95	-13.40	0.00
+Twister	5cfc019413	4.58	7.03	-6.90	0.00
+Acid Rider	ee3391382d	2.83	6.90	-12.60	0.00
+Resonant Psy Line	3ac7150d1f	-4.11	5.95	-4.80	0.00
+Goa Acid	d602b998cf	-0.67	5.75	-9.10	0.00
+Synced Squelch	5c53296c94	-5.56	4.99	-16.70	0.30
+Goa Lead	db0ad62bfa	-1.11	6.49	-3.10	0.00
+Psy Zap Lead	0e6ebdef96	3.08	6.31	-2.80	0.00
+Hypnotic Lead	4cd7c1294f	4.36	6.55	-6.30	0.00
+Trance Saw Lead	ff295ac962	-3.73	5.10	-6.30	0.00
+Eastern Lead	12c9276d5a	-4.85	0.02	-1.30	0.00
+Squelch Lead	d42fe7f97f	5.15	8.19	-5.20	0.00
+Screaming Psy	410915ec5d	9.42	8.50	-6.60	0.00
+Sitar Lead	2b0491cdbe	-10.45	0.30	-0.30	0.00
+Morning Lead	03995b952a	-1.05	3.87	-3.70	0.00
+Delayed Wah Lead	325fcb5307	1.42	4.36	-2.40	0.00
+Psy Pluck	2ed2427eb7	-6.84	4.20	-3.10	0.00
+Fifth Stab	3c800f9918	-8.98	4.32	-4.00	0.00
+Dub Stab	6e18ade93f	-5.37	1.22	-0.70	0.00
+Psy Bell	bec93831de	-0.18	6.59	-4.80	0.00
+Metallic Stab	ba6ec4af26	-7.54	3.40	-2.10	0.00
+Pluck Echo	ff2e55b10d	-8.60	5.38	-5.20	0.00
+Hollow Stab	278a28e403	-1.17	6.80	-4.00	0.00
+Tribal Pluck	d9c3ea732a	-13.72	-7.44	-13.50	0.00
+Laser Drop	5b98cc53d3	-9.14	-0.90	-4.20	0.00
+Psy Zap	e72647d8ad	-4.07	4.08	-1.40	0.00
+Rising Noise	597c0fce7e	2.07	6.68	-1.00	0.76
+Dark Riser	4ca62e70ad	5.66	7.04	-13.60	1.92
+Bubble Zap	efb8c1df49	-7.53	1.07	-17.00	0.00
+Alien Chatter	eeee65885a	3.71	4.34	-0.30	0.00
+Wormhole	94f5ca4100	2.22	6.38	-19.90	0.26
+Psy Siren	a9a0f7c86e	8.66	8.01	-5.70	0.00
+Filter Scream	645eded3ec	6.88	9.71	-9.90	0.08
+Tape Stop	429c1d37c8	-4.41	4.43	-7.10	0.00
+Gated Atmosphere	95efcb3752	-8.10	3.55	-7.00	0.00
+Psy Drone	339d022312	2.53	6.34	-22.90	0.28
+Night Pad	8ce75ba5b4	4.55	6.00	-19.40	0.32
+Sunrise Pad	5350eb8469	-3.20	2.43	-9.30	0.20
+Mantra Drone	958c1e9c3f	1.53	6.37	-8.70	0.10
+Trance Gate	ea509e18a9	-2.96	4.61	-4.70	0.00
+Morning Arp	c13ce5a870	-6.10	5.67	-4.50	0.00
+Night Arp	2f83999fe2	-5.20	6.54	-11.80	0.00
+Hypno Arp	efe3917d13	-6.06	4.61	-6.00	0.00
+Goa Arp	39f7e361e8	2.05	6.42	-4.30	0.00
+Synced Psy Arp	93928907b7	-8.48	4.81	-5.00	0.08
+Triplet Psy Arp	8492371b9f	-10.04	2.67	-5.50	0.00
+Acid Rust	1024af97b2	0.24	6.82	-15.30	0.00
+Squelch Bass	bec30f4d09	0.10	6.66	-14.50	0.00
+Acid Saw	fd4f03f75f	-3.80	3.55	-10.60	0.00
+Acid Square	d4dbd2ca3f	-0.56	4.25	-10.40	0.00
+Rubber Acid	65c667dfa8	1.84	6.17	-22.90	0.00
+Dry Acid	1de92456ba	-4.01	3.06	-20.30	0.00
+Long Squelch	593c2c3d40	-2.61	3.84	-5.60	0.00
+Short Squelch	a9ee6fae46	-2.86	3.81	-14.90	0.00
+Bright Acid	6ecdd84310	-3.54	3.68	-9.30	0.00
+Dark Acid	a258b1fb61	-2.59	4.02	-16.80	0.00
+Screaming Acid	1a2ab93824	2.17	7.56	-17.60	0.00
+Mellow Acid	9808ddc4a7	-1.62	4.63	-24.20	0.00
+Distorted Acid	9f5ad523dc	2.98	7.20	-22.40	0.00
+Overdrive Squelch	a73efce14b	5.79	7.17	-25.60	0.00
+Fuzz Acid	782664151d	4.28	6.81	-20.00	0.00
+Grit Line	cb15b1455f	1.85	6.87	-16.70	0.00
+Crushed Acid	5f7fe21ed7	4.07	6.52	-10.00	0.00
+Burnt Acid	7c66fb2d99	2.93	6.94	-15.30	0.00
+Hot Wire	b6be8a03be	5.74	6.87	-26.50	0.00
+Melted Line	55494cd9bd	1.19	7.05	-14.90	0.00
+Slide Acid	a41c58fbad	-2.88	3.62	-13.50	0.00
+Portamento Acid	d36d677a6a	-0.41	4.25	-13.60	0.00
+Gliss Acid	577e724881	-3.52	3.69	-13.30	0.00
+Always Slide	d52115418b	-1.69	3.86	-13.10	0.00
+Stair Acid	ade29e65fc	-0.41	4.32	-13.80	0.00
+Bending Acid	ecd49de7b4	-2.95	3.69	-13.60	0.00
+Sweeping Acid	3ecfacc599	-0.72	4.07	-25.70	0.00
+Wobbling Acid	5b1c6acf03	-0.69	4.29	-15.60	0.00
+Random Acid	deb34f5d76	-1.06	3.72	-13.70	0.00
+Accent Acid	f56a024dc8	-1.77	3.76	-13.00	0.00
+Rising Acid	255376ade1	-0.62	4.43	-34.20	0.00
+Keyed Acid	35d465033e	-2.73	3.63	-10.70	0.00
+Talking Acid	dc76d6cb95	-8.14	0.85	-11.70	0.00
+Vowel Acid	a7d46bed56	-6.01	1.55	-13.10	0.00
+Acid Repeats	85caf66fdd	2.42	6.92	-11.20	0.00
+Acid Gallop	937fdf5462	-8.90	2.38	-3.60	0.00
+Synced Acid	e104ff9ea9	-5.40	5.28	-8.50	0.08
+Synced Acid Eighths	0d33c7a6ba	-6.04	3.59	-4.20	0.20
+Acid Steps	430774ad71	0.08	4.77	-5.30	0.00
+Acid Memory	4bdf09619b	-8.11	2.74	-2.90	0.00
+Synced Acid Arp	fc1c81b9f5	-8.11	2.89	-2.80	0.08
+Acid Bounce	4a752f9b01	2.12	5.13	-5.60	0.00
+Acid Top Line	0bf0218731	0.81	6.74	-9.40	0.00
+High Acid	055247b407	0.95	4.33	-7.40	0.00
+Acid Fifths	b3abde0b96	-0.89	5.58	-12.30	0.00
+Acid Octaves	fb07668df4	-0.75	3.70	-11.70	0.00
+Hollow Acid	24ceda9139	-2.36	3.62	-15.60	0.00
+Duo Acid	5d4c16c323	-0.93	4.91	-24.10	0.00

@@ -123,8 +123,15 @@ namespace oxide::key
 
 namespace oxide::line
 {
-    // The output stage's volts to the plugin's full scale: the VCA's own ceiling (1 mA through R55's 3.3K)
-    constexpr double kOutputVoltsAtFullScale = 3.3;
+    // The output stage's volts to the plugin's full scale. The VCA's own ceiling is 3.3 V (1 mA through R55's 3.3K),
+    // but a voice as it is usually set gives a volt or less: with the ceiling as full scale it came out far too
+    // quiet beside other instruments. At one volt a plain voice with VOLUME all the way up is about full scale, and
+    // VOLUME (which every preset keeps) sets where it sits: the factory voices' VOLUME is set by their measured
+    // loudness (tools/make_factory.py).
+    constexpr double kOutputVoltsAtFullScale = 1.0;
+    // ... and what it was up to version 0.1.0: a project saved then has its VOLUME turned down by as much when it
+    // is read, so it sounds as it was saved
+    constexpr double kOutputVoltsBefore = 3.3;
     // How finely the model is stepped: the voice runs at about this rate or above (a power of two times the host's
     // rate), High in the display's menu twice that
     constexpr double kVoiceRate = 88000.0;

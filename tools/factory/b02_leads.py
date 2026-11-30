@@ -56,8 +56,8 @@ VOICES = [
       pulse_width=0.6, osc2_wave=SAW, detune=ct(6), frequency=hz(1500), q=q(3.0), env_amount=oc(2.0)),
     v("Chiptune", HELD, osc1_wave=SQR, osc2_wave=SQR, osc_balance=0.0, octave=F4, lfo_wave=L_TRI,
       lfo_rate=rate(6.0), lfo_pitch=st(0.3), frequency=1.0, q=0.0, env_amount=0.5),
-    v("Pocket Game", vol(0.0, t(0.6), vs(-12.0), t(0.1)), osc1_wave=PW, pulse_width=0.75, osc_balance=0.0,
-      octave=F4, glide_type=GLISS, glide_time=glide(0.08), frequency=1.0, q=0.0, env_amount=0.5),
+    v("Pocket Game", vol(0.0, t(0.6), vs(-4.0), t(0.1)), osc1_wave=PW, pulse_width=0.75, osc_balance=0.0, octave=F4,
+      glide_type=GLISS, glide_time=glide(0.08), frequency=1.0, q=0.0, env_amount=0.5),
 
     # ---- soft and round
     v("Whistle Lead", HELD, VIBRATO, osc1_wave=TRI, osc2_wave=TRI, osc2_octave=shift(2), osc_balance=0.3,
@@ -104,7 +104,7 @@ VOICES = [
     v("Harpsi Lead", HELD, FAST_VIBRATO, osc1_special=HARPSICHORD, osc2_wave=OSC1, detune=ct(6), frequency=hz(3000),
       q=q(2.0), env_amount=oc(1.0)),
     v("Organ Lead", vol(0.0, t(2.0), 1.0, t(0.08)), FAST_VIBRATO, osc1_special=FULL_ORGAN, osc_balance=0.0,
-      frequency=hz(5000), q=0.0, env_amount=0.5),
+      frequency=hz(5000), q=0.0, env_amount=0.5, filter_drive=db(8.0)),
     v("Double Pulse Lead", HELD, VIBRATO, osc1_special=DOUBLE_PULSE, osc2_wave=OSC1, detune=ct(7),
       frequency=hz(2500), q=q(2.5), env_amount=oc(1.0)),
     v("Random Lead", HELD, osc1_special=RANDOM_WAVE, osc2_wave=TRI, osc2_octave=shift(1), osc_balance=0.35,

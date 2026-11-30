@@ -16,6 +16,7 @@
     <p id="env2_d" v="0.6274"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.4721"/>
   </Preset>
   <Preset name="Glide Saw">
     <p id="detune" v="0.5538"/>
@@ -26,6 +27,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.4239"/>
   </Preset>
   <Preset name="Wide Saws">
     <p id="osc2_octave" v="1"/>
@@ -38,6 +40,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.537"/>
   </Preset>
   <Preset name="Screamer">
     <p id="detune" v="0.5586"/>
@@ -50,6 +53,7 @@
     <p id="env2_d" v="0.6463"/>
     <p id="env2_s" v="0.6"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.2496"/>
   </Preset>
   <Preset name="Resonant Lead">
     <p id="glide_type" v="1"/>
@@ -63,6 +67,7 @@
     <p id="env2_d" v="0.6374"/>
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.33"/>
   </Preset>
   <Preset name="Sunrise Lead">
     <p id="osc2_octave" v="3"/>
@@ -80,6 +85,7 @@
     <p id="env2_d" v="0.6619"/>
     <p id="env2_s" v="0.6"/>
     <p id="env2_r" v="0.5684"/>
+    <p id="volume" v="0.4721"/>
   </Preset>
   <Preset name="Copper Wire">
     <p id="osc_balance" v="0"/>
@@ -95,6 +101,7 @@
     <p id="env2_d" v="0.5874"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.3583"/>
   </Preset>
   <Preset name="Fifth Lead">
     <p id="interval" v="14"/>
@@ -107,6 +114,7 @@
     <p id="env_amount" v="0.7028"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4781"/>
   </Preset>
   <Preset name="Fourth Lead">
     <p id="detune" v="0.5344"/>
@@ -120,6 +128,7 @@
     <p id="env_amount" v="0.7028"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4493"/>
   </Preset>
   <Preset name="Octave Bend">
     <p id="detune" v="0.5441"/>
@@ -132,6 +141,7 @@
     <p id="env_amount" v="0.7028"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4605"/>
   </Preset>
   <Preset name="Wailing Saw">
     <p id="detune" v="0.5635"/>
@@ -148,6 +158,7 @@
     <p id="env2_d" v="0.6808"/>
     <p id="env2_s" v="0.7"/>
     <p id="env2_r" v="0.5874"/>
+    <p id="volume" v="0.405"/>
   </Preset>
   <Preset name="Thin Lead">
     <p id="osc2_wave" v="3"/>
@@ -161,6 +172,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3499"/>
   </Preset>
   <Preset name="Square Lead">
     <p id="osc1_wave" v="2"/>
@@ -174,6 +186,7 @@
     <p id="env_amount" v="0.7028"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4503"/>
   </Preset>
   <Preset name="PWM Lead">
     <p id="osc1_wave" v="4"/>
@@ -188,6 +201,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3893"/>
   </Preset>
   <Preset name="Narrow Pulse">
     <p id="osc1_wave" v="3"/>
@@ -202,6 +216,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4571"/>
   </Preset>
   <Preset name="Hollow Lead">
     <p id="osc1_wave" v="2"/>
@@ -216,6 +231,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.413"/>
   </Preset>
   <Preset name="Clarinet Lead">
     <p id="osc1_wave" v="2"/>
@@ -229,6 +245,7 @@
     <p id="env1_a" v="0.3947"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.485"/>
+    <p id="volume" v="0.5006"/>
   </Preset>
   <Preset name="Oboe Lead">
     <p id="osc1_wave" v="3"/>
@@ -245,6 +262,7 @@
     <p id="env1_a" v="0.3947"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.485"/>
+    <p id="volume" v="0.4537"/>
   </Preset>
   <Preset name="Pulse Swell">
     <p id="osc1_wave" v="4"/>
@@ -260,6 +278,7 @@
     <p id="env2_d" v="0.6808"/>
     <p id="env2_s" v="0.6"/>
     <p id="env2_r" v="0.5684"/>
+    <p id="volume" v="0.3822"/>
   </Preset>
   <Preset name="Chiptune">
     <p id="osc1_wave" v="2"/>
@@ -273,6 +292,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4887"/>
   </Preset>
   <Preset name="Pocket Game">
     <p id="osc1_wave" v="3"/>
@@ -285,8 +305,9 @@
     <p id="q" v="0"/>
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.6029"/>
-    <p id="env1_s" v="0.8"/>
+    <p id="env1_s" v="0.9333"/>
     <p id="env1_r" v="0.4505"/>
+    <p id="volume" v="0.6769"/>
   </Preset>
   <Preset name="Whistle Lead">
     <p id="osc1_wave" v="0"/>
@@ -301,6 +322,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.5902"/>
   </Preset>
   <Preset name="Mellow Lead">
     <p id="osc1_wave" v="0"/>
@@ -313,6 +335,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.6162"/>
   </Preset>
   <Preset name="Flute Lead">
     <p id="osc1_wave" v="0"/>
@@ -327,6 +350,7 @@
     <p id="env1_a" v="0.4615"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5095"/>
+    <p id="volume" v="0.6757"/>
   </Preset>
   <Preset name="Breath Lead">
     <p id="noise_balance" v="0.25"/>
@@ -339,6 +363,7 @@
     <p id="env1_a" v="0.4224"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.544"/>
+    <p id="volume" v="0.4123"/>
   </Preset>
   <Preset name="Ocarina">
     <p id="osc1_wave" v="0"/>
@@ -354,6 +379,7 @@
     <p id="env1_a" v="0.3556"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.485"/>
+    <p id="volume" v="0.646"/>
   </Preset>
   <Preset name="Glass Whistle">
     <p id="octave" v="3"/>
@@ -367,6 +393,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="osc1_special" v="6"/>
+    <p id="volume" v="0.6263"/>
   </Preset>
   <Preset name="Soft Sine Lead">
     <p id="osc1_wave" v="0"/>
@@ -383,6 +410,7 @@
     <p id="env1_a" v="0.2888"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.544"/>
+    <p id="volume" v="0.5018"/>
   </Preset>
   <Preset name="Night Flight">
     <p id="osc1_wave" v="0"/>
@@ -399,6 +427,7 @@
     <p id="env1_a" v="0.4439"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.6274"/>
+    <p id="volume" v="0.5689"/>
   </Preset>
   <Preset name="Wah Lead">
     <p id="lfo_rate" v="0.5596"/>
@@ -408,6 +437,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3217"/>
   </Preset>
   <Preset name="Singing Lead">
     <p id="lfo_rate" v="0.7506"/>
@@ -420,6 +450,7 @@
     <p id="env_amount" v="0.7028"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4178"/>
   </Preset>
   <Preset name="Formant Sweep">
     <p id="filter_type" v="2"/>
@@ -433,6 +464,7 @@
     <p id="env2_d" v="0.6808"/>
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.5874"/>
+    <p id="volume" v="0.419"/>
   </Preset>
   <Preset name="Vowel Lead">
     <p id="osc1_wave" v="3"/>
@@ -448,6 +480,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3811"/>
   </Preset>
   <Preset name="Talking Lead">
     <p id="lfo_wave" v="5"/>
@@ -460,6 +493,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3698"/>
   </Preset>
   <Preset name="Envelope Mouth">
     <p id="detune" v="0.5393"/>
@@ -474,6 +508,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.3319"/>
   </Preset>
   <Preset name="Peaking Lead">
     <p id="filter_drive" v="0.8095"/>
@@ -486,6 +521,7 @@
     <p id="env2_d" v="0.616"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.2921"/>
   </Preset>
   <Preset name="High Pass Lead">
     <p id="detune" v="0.5538"/>
@@ -499,6 +535,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.487"/>
   </Preset>
   <Preset name="Strong Lead">
     <p id="osc2_wave" v="5"/>
@@ -512,6 +549,7 @@
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.544"/>
     <p id="osc1_special" v="3"/>
+    <p id="volume" v="0.4186"/>
   </Preset>
   <Preset name="Strong Glide">
     <p id="glide_time" v="0.1826"/>
@@ -526,6 +564,7 @@
     <p id="env1_r" v="0.5285"/>
     <p id="triggering" v="0"/>
     <p id="osc1_special" v="3"/>
+    <p id="volume" v="0.5771"/>
   </Preset>
   <Preset name="Harpsi Lead">
     <p id="osc2_wave" v="5"/>
@@ -539,9 +578,11 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="osc1_special" v="2"/>
+    <p id="volume" v="0.492"/>
   </Preset>
   <Preset name="Organ Lead">
     <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.9048"/>
     <p id="lfo_rate" v="0.7861"/>
     <p id="lfo_intro" v="0.1768"/>
     <p id="lfo_pitch" v="0.5928"/>
@@ -551,6 +592,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.4316"/>
     <p id="osc1_special" v="1"/>
+    <p id="volume" v="0.4142"/>
   </Preset>
   <Preset name="Double Pulse Lead">
     <p id="osc2_wave" v="5"/>
@@ -564,6 +606,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="osc1_special" v="4"/>
+    <p id="volume" v="0.3548"/>
   </Preset>
   <Preset name="Random Lead">
     <p id="osc2_wave" v="0"/>
@@ -576,6 +619,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="osc1_special" v="5"/>
+    <p id="volume" v="0.6191"/>
   </Preset>
   <Preset name="Ring Lead">
     <p id="osc_balance" v="0"/>
@@ -588,6 +632,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="osc1_special" v="7"/>
+    <p id="volume" v="0.5242"/>
   </Preset>
   <Preset name="Gapped Lead">
     <p id="osc2_wave" v="5"/>
@@ -601,6 +646,7 @@
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
     <p id="osc1_special" v="8"/>
+    <p id="volume" v="0.4721"/>
   </Preset>
   <Preset name="Hollow Wave Lead">
     <p id="osc_balance" v="0"/>
@@ -613,6 +659,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="osc1_special" v="9"/>
+    <p id="volume" v="0.5439"/>
   </Preset>
   <Preset name="Harsh Lead">
     <p id="detune" v="0.5538"/>
@@ -626,6 +673,7 @@
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
     <p id="osc1_special" v="10"/>
+    <p id="volume" v="0.2856"/>
   </Preset>
   <Preset name="Bell Lead">
     <p id="osc2_wave" v="0"/>
@@ -641,6 +689,7 @@
     <p id="env1_s" v="0.8333"/>
     <p id="env1_r" v="0.5874"/>
     <p id="osc1_special" v="6"/>
+    <p id="volume" v="0.6483"/>
   </Preset>
   <Preset name="Trill Lead">
     <p id="osc1_wave" v="2"/>
@@ -653,6 +702,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.6085"/>
   </Preset>
   <Preset name="Minor Third Trill">
     <p id="detune" v="0.5393"/>
@@ -665,6 +715,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4542"/>
   </Preset>
   <Preset name="Gliss Lead">
     <p id="osc1_wave" v="2"/>
@@ -676,6 +727,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.6064"/>
   </Preset>
   <Preset name="Fixed Glide Lead">
     <p id="detune" v="0.5441"/>
@@ -690,6 +742,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.4441"/>
   </Preset>
   <Preset name="Legato Glide">
     <p id="osc1_wave" v="3"/>
@@ -707,6 +760,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.3882"/>
   </Preset>
   <Preset name="Stairway Glide">
     <p id="osc1_wave" v="2"/>
@@ -719,6 +773,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.4119"/>
   </Preset>
   <Preset name="Duo Fifths">
     <p id="detune" v="0.5344"/>
@@ -728,6 +783,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="function" v="2"/>
+    <p id="volume" v="0.4836"/>
   </Preset>
   <Preset name="Duo Harmony">
     <p id="osc1_wave" v="2"/>
@@ -740,6 +796,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="function" v="2"/>
+    <p id="volume" v="0.4797"/>
   </Preset>
   <Preset name="Duo Whistles">
     <p id="osc1_wave" v="0"/>
@@ -754,6 +811,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="function" v="2"/>
+    <p id="volume" v="0.5728"/>
   </Preset>
   <Preset name="Duo Strong">
     <p id="frequency" v="0.7344"/>
@@ -764,6 +822,7 @@
     <p id="function" v="2"/>
     <p id="osc1_special" v="3"/>
     <p id="osc2_special" v="2"/>
+    <p id="volume" v="0.5636"/>
   </Preset>
   <Preset name="Distorted Lead">
     <p id="osc1_wave" v="2"/>
@@ -777,6 +836,7 @@
     <p id="env2_d" v="0.6274"/>
     <p id="env2_s" v="0.6"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.2399"/>
   </Preset>
   <Preset name="Hard Sync Feel">
     <p id="osc2_octave" v="4"/>
@@ -791,6 +851,7 @@
     <p id="env2_d" v="0.5285"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.2424"/>
   </Preset>
   <Preset name="Laser Lead">
     <p id="osc1_wave" v="2"/>
@@ -804,6 +865,7 @@
     <p id="env1_r" v="0.5285"/>
     <p id="env2_d" v="0.544"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.3593"/>
   </Preset>
   <Preset name="Acid Lead">
     <p id="glide_type" v="1"/>
@@ -819,6 +881,7 @@
     <p id="env2_s" v="0.15"/>
     <p id="env2_r" v="0.5095"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.3008"/>
   </Preset>
   <Preset name="Noise Lead">
     <p id="noise_balance" v="0.45"/>
@@ -831,6 +894,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3864"/>
   </Preset>
   <Preset name="Bitter Lead">
     <p id="osc1_wave" v="3"/>
@@ -845,5 +909,6 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.2835"/>
   </Preset>
 </OxideBank>

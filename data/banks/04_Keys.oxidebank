@@ -3,12 +3,14 @@
 <OxideBank name="Keys">
   <Preset name="Full Organ">
     <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.9048"/>
     <p id="frequency" v="0.8551"/>
     <p id="q" v="0"/>
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.3916"/>
     <p id="osc1_special" v="1"/>
+    <p id="volume" v="0.4023"/>
   </Preset>
   <Preset name="Organ">
     <p id="osc1_wave" v="2"/>
@@ -19,6 +21,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.3916"/>
+    <p id="volume" v="0.4335"/>
   </Preset>
   <Preset name="Organ Sixteen">
     <p id="osc1_wave" v="2"/>
@@ -30,6 +33,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.3916"/>
+    <p id="volume" v="0.5152"/>
   </Preset>
   <Preset name="Rotary Organ">
     <p id="osc2_wave" v="0"/>
@@ -44,12 +48,14 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.3916"/>
     <p id="osc1_special" v="1"/>
+    <p id="volume" v="0.6438"/>
   </Preset>
   <Preset name="Chapel Organ">
     <p id="osc2_wave" v="0"/>
     <p id="octave" v="1"/>
     <p id="osc2_octave" v="3"/>
     <p id="osc_balance" v="0.3"/>
+    <p id="filter_drive" v="0.881"/>
     <p id="frequency" v="0.7773"/>
     <p id="q" v="0.0554"/>
     <p id="env_amount" v="0.5"/>
@@ -57,6 +63,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.6029"/>
     <p id="osc1_special" v="1"/>
+    <p id="volume" v="0.4057"/>
   </Preset>
   <Preset name="Percussive Organ">
     <p id="osc1_wave" v="2"/>
@@ -72,6 +79,7 @@
     <p id="env2_d" v="0.5285"/>
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.3916"/>
+    <p id="volume" v="0.42"/>
   </Preset>
   <Preset name="Combo Organ">
     <p id="osc1_wave" v="3"/>
@@ -86,6 +94,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.3916"/>
+    <p id="volume" v="0.5173"/>
   </Preset>
   <Preset name="Reed Organ">
     <p id="osc1_wave" v="3"/>
@@ -98,6 +107,7 @@
     <p id="env1_a" v="0.3556"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.485"/>
+    <p id="volume" v="0.4597"/>
   </Preset>
   <Preset name="Clav">
     <p id="osc1_wave" v="3"/>
@@ -114,6 +124,7 @@
     <p id="env2_d" v="0.544"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.4508"/>
   </Preset>
   <Preset name="Funk Clav">
     <p id="osc1_wave" v="3"/>
@@ -130,6 +141,7 @@
     <p id="env2_d" v="0.5005"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.6641"/>
   </Preset>
   <Preset name="Electric Piano">
     <p id="osc1_wave" v="0"/>
@@ -145,6 +157,7 @@
     <p id="env2_d" v="0.6463"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5684"/>
+    <p id="volume" v="0.5875"/>
   </Preset>
   <Preset name="Tine Piano">
     <p id="osc1_wave" v="0"/>
@@ -157,6 +170,7 @@
     <p id="env1_s" v="0.5"/>
     <p id="env1_r" v="0.5874"/>
     <p id="osc2_special" v="6"/>
+    <p id="volume" v="0.6926"/>
   </Preset>
   <Preset name="Harpsichord">
     <p id="osc2_wave" v="5"/>
@@ -172,21 +186,24 @@
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
     <p id="osc1_special" v="2"/>
+    <p id="volume" v="0.612"/>
   </Preset>
   <Preset name="Lute Keys">
     <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.881"/>
     <p id="filter_type" v="2"/>
     <p id="separation" v="0.3"/>
     <p id="frequency" v="0.6229"/>
     <p id="q" v="0.3199"/>
     <p id="env_amount" v="0.7319"/>
-    <p id="env1_d" v="0.6863"/>
+    <p id="env1_d" v="0.7243"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.544"/>
     <p id="env2_d" v="0.5684"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
     <p id="osc1_special" v="2"/>
+    <p id="volume" v="0.4989"/>
   </Preset>
   <Preset name="Toy Piano">
     <p id="osc1_wave" v="0"/>
@@ -200,6 +217,7 @@
     <p id="env1_d" v="0.6808"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.5095"/>
+    <p id="volume" v="0.6501"/>
   </Preset>
   <Preset name="Upright Synth">
     <p id="detune" v="0.5393"/>
@@ -212,6 +230,7 @@
     <p id="env2_d" v="0.616"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5684"/>
+    <p id="volume" v="0.5725"/>
   </Preset>
   <Preset name="Honky Keys">
     <p id="osc1_wave" v="2"/>
@@ -225,6 +244,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0.15"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.5263"/>
   </Preset>
   <Preset name="Dulcimer">
     <p id="osc1_wave" v="3"/>
@@ -241,6 +261,7 @@
     <p id="env2_d" v="0.5874"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5565"/>
   </Preset>
   <Preset name="Vibes">
     <p id="osc1_wave" v="0"/>
@@ -255,6 +276,7 @@
     <p id="env1_d" v="0.7398"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.6463"/>
+    <p id="volume" v="0.6672"/>
   </Preset>
   <Preset name="Bell Keys">
     <p id="osc2_wave" v="5"/>
@@ -267,6 +289,7 @@
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.6808"/>
     <p id="osc1_special" v="6"/>
+    <p id="volume" v="0.5788"/>
   </Preset>
   <Preset name="Celesta">
     <p id="osc1_wave" v="0"/>
@@ -279,6 +302,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.6029"/>
+    <p id="volume" v="0.5721"/>
   </Preset>
   <Preset name="Glockenspiel">
     <p id="osc1_wave" v="0"/>
@@ -292,6 +316,7 @@
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.6274"/>
     <p id="osc2_special" v="6"/>
+    <p id="volume" v="0.6449"/>
   </Preset>
   <Preset name="Music Box">
     <p id="osc1_wave" v="0"/>
@@ -306,6 +331,7 @@
     <p id="env1_d" v="0.6963"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.6029"/>
+    <p id="volume" v="0.6926"/>
   </Preset>
   <Preset name="Ring Mallet">
     <p id="osc2_wave" v="0"/>
@@ -317,21 +343,23 @@
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.5684"/>
     <p id="osc1_special" v="7"/>
+    <p id="volume" v="0.7112"/>
   </Preset>
   <Preset name="Wood Mallet">
-    <p id="osc1_wave" v="0"/>
+    <p id="osc1_wave" v="2"/>
     <p id="osc_balance" v="0"/>
     <p id="filter_type" v="2"/>
     <p id="separation" v="0.15"/>
-    <p id="frequency" v="0.6551"/>
-    <p id="q" v="0.4614"/>
+    <p id="frequency" v="0.5451"/>
+    <p id="q" v="0.4041"/>
     <p id="env_amount" v="0.7319"/>
-    <p id="env1_d" v="0.616"/>
+    <p id="env1_d" v="0.6619"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.5095"/>
     <p id="env2_d" v="0.466"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5804"/>
   </Preset>
   <Preset name="Steel Drum">
     <p id="osc2_wave" v="0"/>
@@ -348,6 +376,7 @@
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
     <p id="osc1_special" v="9"/>
+    <p id="volume" v="0.6001"/>
   </Preset>
   <Preset name="Reed">
     <p id="osc1_wave" v="3"/>
@@ -360,6 +389,7 @@
     <p id="env1_a" v="0.2888"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.4505"/>
+    <p id="volume" v="0.4597"/>
   </Preset>
   <Preset name="Pipe">
     <p id="osc1_wave" v="0"/>
@@ -372,6 +402,7 @@
     <p id="env1_a" v="0.3947"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.485"/>
+    <p id="volume" v="0.5569"/>
   </Preset>
   <Preset name="Accordion">
     <p id="osc1_wave" v="3"/>
@@ -384,6 +415,7 @@
     <p id="env1_a" v="0.3947"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.485"/>
+    <p id="volume" v="0.4503"/>
   </Preset>
   <Preset name="Harmonium">
     <p id="osc1_wave" v="3"/>
@@ -398,6 +430,7 @@
     <p id="env1_a" v="0.4892"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.544"/>
+    <p id="volume" v="0.4822"/>
   </Preset>
   <Preset name="Duo Organ">
     <p id="frequency" v="0.8288"/>
@@ -408,6 +441,7 @@
     <p id="function" v="2"/>
     <p id="osc1_special" v="1"/>
     <p id="osc2_special" v="1"/>
+    <p id="volume" v="0.7324"/>
   </Preset>
   <Preset name="Duo Piano">
     <p id="osc1_wave" v="0"/>
@@ -422,5 +456,6 @@
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5684"/>
     <p id="function" v="2"/>
+    <p id="volume" v="0.6603"/>
   </Preset>
 </OxideBank>

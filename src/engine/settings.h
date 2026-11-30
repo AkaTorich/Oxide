@@ -51,7 +51,7 @@ namespace oxide
         float oscBalance = 0.5f;                    // "1" (left) ... "=" ... "2" (right)
         float noiseBalance = 0.0f;                  // "OSC" (left) ... "=" ... "NOISE" (right)
         float drive = 0.6f;                         // FILTER DRIVE
-        float volume = 0.8f;
+        float volume = 0.5f;
 
         // ---- the LFO and the wheels' amounts
         int lfoWave = kLfoTri;

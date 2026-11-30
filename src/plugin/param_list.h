@@ -55,6 +55,6 @@ OXIDE_PARAM (ArpMemory,    "arp_memory",    0.0, 1.0,  0.0,   kSwitch, "Arp Mode
 OXIDE_PARAM (Osc1Special,  "osc1_special",  0.0, 13.0, 0.0,   kSwitch, "Osc 1 Special Wave", "Switch|Full Organ|Harpsichord|Strong Lead|Double Pulse|Random|Wave -8|Wave -9|Wave -10|Wave -11|Wave -12|Edit|Wavetable 1|Wavetable 2")
 OXIDE_PARAM (Osc2Special,  "osc2_special",  0.0, 13.0, 0.0,   kSwitch, "Osc 2 Special Wave", "Switch|Full Organ|Harpsichord|Strong Lead|Double Pulse|Random|Wave -8|Wave -9|Wave -10|Wave -11|Wave -12|Edit|Wavetable 1|Wavetable 2")
 
-OXIDE_PARAM (Volume,       "volume",        0.0, 1.0,  0.8,   kKnob,   "Volume",             "")
+OXIDE_PARAM (Volume,       "volume",        0.0, 1.0,  0.5,   kKnob,   "Volume",             "")
 OXIDE_PARAM (FineTune,     "fine_tune",     0.0, 1.0,  0.5,   kKnob,   "Fine Tune",          "")
 OXIDE_PARAM (Tempo,        "tempo",         0.0, 1.0,  0.5,   kKnob,   "Tempo",              "")

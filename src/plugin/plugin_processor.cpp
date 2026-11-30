@@ -1,5 +1,6 @@
 #include "plugin_processor.h"
 
+#include "engine/calibration.h"
 #include "ui/plugin_editor.h"
 
 namespace oxide
@@ -10,6 +11,9 @@ namespace oxide
         constexpr const char* kSequencesTag = "Sequences";
         constexpr const char* kWavesTag = "Waves";
         constexpr const char* kArpMemoryTag = "ArpMemory";
+        // The project's mark of the output level it was saved with (the output's volts at full scale). A project
+        // without it was saved while the plugin came out some 10 dB quieter (line::kOutputVoltsBefore).
+        constexpr const char* kLevelMark = "outputVolts";
 
         int specialParam (int which)                { return which == 0 ? kOsc1Special : kOsc2Special; }
     }
@@ -464,6 +468,7 @@ namespace oxide
             xml->setAttribute ("presetPlace", where.place);
         }
         xml->setAttribute ("precision", precision.load());
+        xml->setAttribute (kLevelMark, line::kOutputVoltsAtFullScale);
         xml->addChildElement (sequencer.toXml().release());
         // the instrument's sequences, as the sequencer writes them; its waves built from harmonics
         xml->createNewChildElement (kSequencesTag)->addTextElement (juce::String (engine.sequencesText()));
@@ -521,6 +526,13 @@ namespace oxide
         }
         for (int which = 0; which < 2; ++which)
             engine.setWavetable (which, tables[(size_t) which]);
+        // a project saved before the output level was raised: its VOLUME is turned down by as much, so it sounds
+        // as it was saved
+        if (! xml->hasAttribute (kLevelMark))
+            for (auto* param : xml->getChildWithTagNameIterator ("PARAM"))
+                if (param->getStringAttribute ("id") == paramId (kVolume))
+                    param->setAttribute ("value", (double) volumeFromBefore ((float) param->getDoubleAttribute ("value", 0.8)));
+        xml->removeAttribute (kLevelMark);
         if (xml->hasTagName (apvts.state.getType()))
             apvts.replaceState (juce::ValueTree::fromXml (*xml));
         stateVersion.fetch_add (1);

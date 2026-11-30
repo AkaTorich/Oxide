@@ -14,7 +14,7 @@ This folder holds two things: Plugin (the instrument) and Oxide (its presets).
 
 2. The presets
    The ten factory banks, 512 voices, one bank a kind of sound (Bass, Leads, Brass, Keys, Plucks, Pads, FX, Arp,
-   Psytrance, Acid), are built into the plugin: at its first start it writes them to Documents/Oxide/Banks. The folder
+   Psytrance, Acid), all of them equally loud, are built into the plugin: at its first start it writes them to Documents/Oxide/Banks. The folder
    Oxide here holds the same banks as files, to have them at hand, and the skin OSCar_Studio: copy its Skins folder to
    Documents/Oxide/Skins and choose it in the display's menu (Skin). Save Preset As (the display's menu) stores your
    sounds in Documents/Oxide/Banks/User.oxidebank; skins go to Documents/Oxide/Skins (the display's menu: Skin,

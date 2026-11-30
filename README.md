@@ -14,7 +14,7 @@ Melody Atoms generators) from Wanderer and Corpuscular; all are GPL v3, so Oxide
 as well: whoever is given the plugin may ask for its source. The ARP tab, the memory of presets with its PRESETS tab
 and the look made of pictures are shared by the synths of the line (Lyserginum, Wanderer, Expanse, Polaris, Oxide).
 
-Version 0.1.0. Author: AkaTorich, 2026.
+Version 0.1.1. Author: AkaTorich, 2026.
 
 ## The sound
 
@@ -43,7 +43,8 @@ Version 0.1.0. Author: AkaTorich, 2026.
   with every key that takes effect; RPT1, RPT2, RPT1&2: the volume envelope, the filter envelope or both repeat with
   the TEMPO clock while a key is held, each repeat lasting GATE TIME; EXT: both repeat with the DAW's sixteenths,
   divided by the TEMPO knob (1, 2, 3, 4, 6, 8, 12, 16). TEMPO all the way left (EXT) runs the clock from the DAW as
-  well. BEAT lights with the pulses.
+  well. While the DAW stands still that clock runs on by itself at the DAW's tempo, so such a voice can be tried
+  without starting the transport. BEAT lights with the pulses.
 - **LFO.** TRI, SAW, SQR (one way only, for trills), ENV (the filter envelope), KBD (the key) and R (a random step
   every cycle); RATE from one cycle in 30 seconds to 30 a second. INTRO: after a new note the modulation starts from
   nothing and grows in after a delay of up to 8 seconds. PITCH MOD (up to seven semitones either way) and AMOUNT (the
@@ -148,8 +149,9 @@ to start one from.
 
 512 factory voices in ten banks, one a kind of sound: Bass, Leads, Brass, Keys, Plucks, Pads, FX, Arp, Psytrance,
 Acid. They are built into the plugin and written out as bank files the first time it starts (a new issue of them
-replaces a bank you have not changed); Save Preset As keeps your own sounds in the User bank. The voices called Synced
-take their steps from the DAW: they play while its transport runs. A preset keeps everything that makes the sound and
+replaces a bank you have not changed); Save Preset As keeps your own sounds in the User bank. All of them are equally
+loud: each was played as its kind is played and its VOLUME turned to where it is as loud as the others. The voices
+called Synced take their steps from the DAW's clock. A preset keeps everything that makes the sound and
 what is played - every control of the panel with VOLUME, FINE TUNE and TEMPO, the ARP tab whole with its ON and LATCH,
 the sequences, the waves built from harmonics, the arpeggiator's memory and the wavetables its oscillators play - so a
 bank or a preset file handed to someone plays the same. The factory

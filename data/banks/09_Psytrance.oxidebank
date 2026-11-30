@@ -8,12 +8,13 @@
     <p id="frequency" v="0.5814"/>
     <p id="q" v="0.3199"/>
     <p id="env_amount" v="0.8217"/>
-    <p id="env1_d" v="0.4905"/>
+    <p id="env1_d" v="0.5784"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3482"/>
     <p id="env2_d" v="0.4416"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5988"/>
   </Preset>
   <Preset name="Psy Tight Bass">
     <p id="osc1_wave" v="3"/>
@@ -23,27 +24,30 @@
     <p id="frequency" v="0.5966"/>
     <p id="q" v="0.2722"/>
     <p id="env_amount" v="0.8403"/>
-    <p id="env1_d" v="0.4587"/>
+    <p id="env1_d" v="0.5571"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3137"/>
     <p id="env2_d" v="0.4071"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.8275"/>
   </Preset>
   <Preset name="Psy Sub Bass">
     <p id="osc1_wave" v="0"/>
     <p id="octave" v="0"/>
     <p id="osc2_octave" v="3"/>
-    <p id="osc_balance" v="0.25"/>
+    <p id="osc_balance" v="0.4"/>
+    <p id="filter_drive" v="0.8571"/>
     <p id="frequency" v="0.6814"/>
     <p id="q" v="0.1695"/>
     <p id="env_amount" v="0.7319"/>
-    <p id="env1_d" v="0.5005"/>
+    <p id="env1_d" v="0.5874"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3482"/>
-    <p id="env2_d" v="0.3916"/>
+    <p id="env2_d" v="0.4316"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.562"/>
   </Preset>
   <Preset name="Night Bass">
     <p id="osc1_wave" v="3"/>
@@ -53,12 +57,13 @@
     <p id="frequency" v="0.5966"/>
     <p id="q" v="0.4041"/>
     <p id="env_amount" v="0.8019"/>
-    <p id="env1_d" v="0.5571"/>
+    <p id="env1_d" v="0.5874"/>
     <p id="env1_s" v="0"/>
-    <p id="env1_r" v="0.4316"/>
+    <p id="env1_r" v="0.3726"/>
     <p id="env2_d" v="0.4505"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.7392"/>
   </Preset>
   <Preset name="Full On Bass">
     <p id="octave" v="1"/>
@@ -67,12 +72,13 @@
     <p id="frequency" v="0.6103"/>
     <p id="q" v="0.3667"/>
     <p id="env_amount" v="0.8217"/>
-    <p id="env1_d" v="0.4792"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3482"/>
     <p id="env2_d" v="0.4316"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.4608"/>
   </Preset>
   <Preset name="Morning Bass">
     <p id="osc1_wave" v="2"/>
@@ -81,12 +87,13 @@
     <p id="frequency" v="0.6344"/>
     <p id="q" v="0.3199"/>
     <p id="env_amount" v="0.7806"/>
-    <p id="env1_d" v="0.5095"/>
+    <p id="env1_d" v="0.5874"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3726"/>
     <p id="env2_d" v="0.466"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.719"/>
   </Preset>
   <Preset name="Dark Roll">
     <p id="osc2_wave" v="2"/>
@@ -97,29 +104,32 @@
     <p id="frequency" v="0.5451"/>
     <p id="q" v="0.4351"/>
     <p id="env_amount" v="0.8019"/>
-    <p id="env1_d" v="0.4729"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3482"/>
     <p id="env2_d" v="0.4202"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.4957"/>
   </Preset>
   <Preset name="Forest Bass">
     <p id="osc1_wave" v="3"/>
     <p id="pulse_width" v="0.7"/>
     <p id="octave" v="1"/>
     <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.8571"/>
     <p id="filter_type" v="2"/>
     <p id="separation" v="0.15"/>
     <p id="frequency" v="0.6103"/>
     <p id="q" v="0.4041"/>
     <p id="env_amount" v="0.8019"/>
-    <p id="env1_d" v="0.466"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3137"/>
     <p id="env2_d" v="0.3916"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.6726"/>
   </Preset>
   <Preset name="Goa Bass">
     <p id="octave" v="1"/>
@@ -128,20 +138,22 @@
     <p id="frequency" v="0.5644"/>
     <p id="q" v="0.504"/>
     <p id="env_amount" v="0.8019"/>
-    <p id="env1_d" v="0.5285"/>
+    <p id="env1_d" v="0.5874"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3916"/>
     <p id="env2_d" v="0.485"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.4589"/>
   </Preset>
   <Preset name="Gallop Bass">
     <p id="octave" v="1"/>
     <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.8571"/>
     <p id="frequency" v="0.5966"/>
     <p id="q" v="0.3199"/>
     <p id="env_amount" v="0.8217"/>
-    <p id="env1_d" v="0.4505"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3137"/>
     <p id="env2_d" v="0.4071"/>
@@ -149,6 +161,7 @@
     <p id="env2_r" v="0"/>
     <p id="triggering" v="4"/>
     <p id="gate_time" v="0.0914"/>
+    <p id="volume" v="0.5768"/>
     <p id="tempo" v="0.7032"/>
   </Preset>
   <Preset name="Punch Bass">
@@ -158,12 +171,13 @@
     <p id="frequency" v="0.6229"/>
     <p id="q" v="0.2583"/>
     <p id="env_amount" v="0.8579"/>
-    <p id="env1_d" v="0.4957"/>
+    <p id="env1_d" v="0.5784"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3482"/>
     <p id="env2_d" v="0.3726"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.4833"/>
   </Preset>
   <Preset name="Rubber Roll">
     <p id="osc1_wave" v="0"/>
@@ -175,25 +189,28 @@
     <p id="frequency" v="0.5814"/>
     <p id="q" v="0.3667"/>
     <p id="env_amount" v="0.7806"/>
-    <p id="env1_d" v="0.485"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3482"/>
     <p id="env2_d" v="0.4505"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.7307"/>
   </Preset>
   <Preset name="Clicky Bass">
     <p id="octave" v="1"/>
     <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.8571"/>
     <p id="frequency" v="0.5814"/>
     <p id="q" v="0.2583"/>
     <p id="env_amount" v="0.8907"/>
-    <p id="env1_d" v="0.466"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3137"/>
     <p id="env2_d" v="0.3327"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5543"/>
   </Preset>
   <Preset name="Pluck Roll">
     <p id="osc1_wave" v="3"/>
@@ -205,12 +222,13 @@
     <p id="frequency" v="0.6229"/>
     <p id="q" v="0.4614"/>
     <p id="env_amount" v="0.8019"/>
-    <p id="env1_d" v="0.5176"/>
+    <p id="env1_d" v="0.5874"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3726"/>
     <p id="env2_d" v="0.4505"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5508"/>
   </Preset>
   <Preset name="Synced Roll">
     <p id="octave" v="1"/>
@@ -219,7 +237,7 @@
     <p id="frequency" v="0.5966"/>
     <p id="q" v="0.3199"/>
     <p id="env_amount" v="0.8217"/>
-    <p id="env1_d" v="0.466"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3137"/>
     <p id="env2_d" v="0.4202"/>
@@ -227,6 +245,7 @@
     <p id="env2_r" v="0"/>
     <p id="triggering" v="5"/>
     <p id="gate_time" v="0.0914"/>
+    <p id="volume" v="0.6434"/>
     <p id="tempo" v="0.0625"/>
   </Preset>
   <Preset name="Twin Roll">
@@ -235,12 +254,13 @@
     <p id="frequency" v="0.5892"/>
     <p id="q" v="0.34"/>
     <p id="env_amount" v="0.8217"/>
-    <p id="env1_d" v="0.4792"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3482"/>
     <p id="env2_d" v="0.4316"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.7568"/>
   </Preset>
   <Preset name="Psy Squelch">
     <p id="octave" v="1"/>
@@ -258,6 +278,7 @@
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.5111"/>
   </Preset>
   <Preset name="Acid Line">
     <p id="octave" v="1"/>
@@ -275,6 +296,7 @@
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.4285"/>
   </Preset>
   <Preset name="Formant Acid">
     <p id="osc1_wave" v="2"/>
@@ -293,6 +315,7 @@
     <p id="env2_d" v="0.544"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.594"/>
   </Preset>
   <Preset name="Twister">
     <p id="osc_balance" v="0"/>
@@ -305,6 +328,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3058"/>
   </Preset>
   <Preset name="Acid Rider">
     <p id="octave" v="1"/>
@@ -320,6 +344,7 @@
     <p id="env2_r" v="0"/>
     <p id="triggering" v="3"/>
     <p id="gate_time" v="0.0914"/>
+    <p id="volume" v="0.3383"/>
     <p id="tempo" v="0.7607"/>
   </Preset>
   <Preset name="Resonant Psy Line">
@@ -335,6 +360,7 @@
     <p id="env2_d" v="0.485"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5044"/>
   </Preset>
   <Preset name="Goa Acid">
     <p id="detune" v="0.5441"/>
@@ -352,6 +378,7 @@
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.4138"/>
   </Preset>
   <Preset name="Synced Squelch">
     <p id="octave" v="1"/>
@@ -370,6 +397,7 @@
     <p id="env2_r" v="0"/>
     <p id="triggering" v="5"/>
     <p id="gate_time" v="0.0914"/>
+    <p id="volume" v="0.5483"/>
     <p id="tempo" v="0.0625"/>
   </Preset>
   <Preset name="Goa Lead">
@@ -387,6 +415,7 @@
     <p id="env2_d" v="0.6463"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.4244"/>
   </Preset>
   <Preset name="Psy Zap Lead">
     <p id="osc1_wave" v="2"/>
@@ -400,6 +429,7 @@
     <p id="env1_r" v="0.5285"/>
     <p id="env2_d" v="0.5285"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.3334"/>
   </Preset>
   <Preset name="Hypnotic Lead">
     <p id="osc1_wave" v="3"/>
@@ -414,6 +444,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3097"/>
   </Preset>
   <Preset name="Trance Saw Lead">
     <p id="detune" v="0.5829"/>
@@ -428,6 +459,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0.6"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.4935"/>
   </Preset>
   <Preset name="Eastern Lead">
     <p id="osc1_wave" v="3"/>
@@ -446,6 +478,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.5263"/>
   </Preset>
   <Preset name="Squelch Lead">
     <p id="glide_type" v="1"/>
@@ -461,6 +494,7 @@
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5095"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.296"/>
   </Preset>
   <Preset name="Screaming Psy">
     <p id="osc1_wave" v="2"/>
@@ -474,6 +508,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.2315"/>
   </Preset>
   <Preset name="Sitar Lead">
     <p id="osc1_wave" v="3"/>
@@ -493,6 +528,7 @@
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.544"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.7265"/>
   </Preset>
   <Preset name="Morning Lead">
     <p id="osc1_wave" v="0"/>
@@ -511,6 +547,7 @@
     <p id="env2_d" v="0.6274"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.5684"/>
+    <p id="volume" v="0.4229"/>
   </Preset>
   <Preset name="Delayed Wah Lead">
     <p id="osc2_wave" v="2"/>
@@ -525,6 +562,7 @@
     <p id="env2_d" v="0.6274"/>
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.3669"/>
   </Preset>
   <Preset name="Psy Pluck">
     <p id="osc1_wave" v="3"/>
@@ -533,12 +571,13 @@
     <p id="frequency" v="0.5966"/>
     <p id="q" v="0.504"/>
     <p id="env_amount" v="0.8019"/>
-    <p id="env1_d" v="0.544"/>
+    <p id="env1_d" v="0.5874"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.4071"/>
     <p id="env2_d" v="0.466"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5902"/>
   </Preset>
   <Preset name="Fifth Stab">
     <p id="detune" v="0.5393"/>
@@ -552,6 +591,7 @@
     <p id="env2_d" v="0.5095"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.6676"/>
   </Preset>
   <Preset name="Dub Stab">
     <p id="osc1_wave" v="2"/>
@@ -567,12 +607,14 @@
     <p id="env2_d" v="0.5095"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5423"/>
   </Preset>
   <Preset name="Psy Bell">
     <p id="osc2_wave" v="0"/>
     <p id="octave" v="3"/>
     <p id="interval" v="14"/>
     <p id="osc_balance" v="0.35"/>
+    <p id="filter_drive" v="0.8571"/>
     <p id="frequency" v="0.7966"/>
     <p id="q" v="0.2583"/>
     <p id="env_amount" v="0.5"/>
@@ -580,6 +622,7 @@
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.544"/>
     <p id="osc1_special" v="6"/>
+    <p id="volume" v="0.4023"/>
   </Preset>
   <Preset name="Metallic Stab">
     <p id="osc2_wave" v="2"/>
@@ -595,6 +638,7 @@
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
     <p id="osc1_special" v="7"/>
+    <p id="volume" v="0.6145"/>
   </Preset>
   <Preset name="Pluck Echo">
     <p id="osc1_wave" v="3"/>
@@ -602,7 +646,7 @@
     <p id="frequency" v="0.6229"/>
     <p id="q" v="0.4614"/>
     <p id="env_amount" v="0.7806"/>
-    <p id="env1_d" v="0.5095"/>
+    <p id="env1_d" v="0.5684"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3916"/>
     <p id="env2_d" v="0.4505"/>
@@ -610,38 +654,40 @@
     <p id="env2_r" v="0"/>
     <p id="triggering" v="4"/>
     <p id="gate_time" v="0.0914"/>
+    <p id="volume" v="0.6531"/>
     <p id="tempo" v="0.5411"/>
   </Preset>
   <Preset name="Hollow Stab">
     <p id="osc2_wave" v="5"/>
     <p id="detune" v="0.5586"/>
+    <p id="filter_drive" v="0.8333"/>
     <p id="frequency" v="0.6344"/>
     <p id="q" v="0.4614"/>
     <p id="env_amount" v="0.7806"/>
-    <p id="env1_d" v="0.5571"/>
+    <p id="env1_d" v="0.6029"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.4316"/>
     <p id="env2_d" v="0.466"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
     <p id="osc1_special" v="9"/>
+    <p id="volume" v="0.4258"/>
   </Preset>
   <Preset name="Tribal Pluck">
     <p id="osc1_wave" v="0"/>
     <p id="osc_balance" v="0"/>
     <p id="lfo_wave" v="3"/>
     <p id="lfo_pitch" v="0.7742"/>
-    <p id="filter_type" v="2"/>
-    <p id="separation" v="0.1"/>
     <p id="frequency" v="0.5814"/>
-    <p id="q" v="0.5376"/>
+    <p id="q" v="0.4614"/>
     <p id="env_amount" v="0.7575"/>
-    <p id="env1_d" v="0.5285"/>
+    <p id="env1_d" v="0.6029"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3916"/>
     <p id="env2_d" v="0.4071"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.877"/>
   </Preset>
   <Preset name="Laser Drop">
     <p id="osc1_wave" v="2"/>
@@ -657,6 +703,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.6738"/>
   </Preset>
   <Preset name="Psy Zap">
     <p id="osc1_wave" v="0"/>
@@ -667,12 +714,13 @@
     <p id="frequency" v="0.4644"/>
     <p id="q" v="1"/>
     <p id="env_amount" v="0.8907"/>
-    <p id="env1_d" v="0.5571"/>
+    <p id="env1_d" v="0.5874"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.4316"/>
     <p id="env2_d" v="0.4316"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5032"/>
   </Preset>
   <Preset name="Rising Noise">
     <p id="noise_balance" v="1"/>
@@ -690,6 +738,7 @@
     <p id="env2_d" v="0.6463"/>
     <p id="env2_s" v="1"/>
     <p id="env2_r" v="0.5874"/>
+    <p id="volume" v="0.3534"/>
   </Preset>
   <Preset name="Dark Riser">
     <p id="octave" v="1"/>
@@ -707,6 +756,7 @@
     <p id="env2_d" v="0.6463"/>
     <p id="env2_s" v="1"/>
     <p id="env2_r" v="0.5684"/>
+    <p id="volume" v="0.2874"/>
   </Preset>
   <Preset name="Bubble Zap">
     <p id="osc1_wave" v="0"/>
@@ -719,7 +769,7 @@
     <p id="frequency" v="0.5229"/>
     <p id="q" v="1"/>
     <p id="env_amount" v="0.2194"/>
-    <p id="env1_d" v="0.4316"/>
+    <p id="env1_d" v="0.5285"/>
     <p id="env1_s" v="0"/>
     <p id="env1_r" v="0.3137"/>
     <p id="env2_d" v="0.4071"/>
@@ -727,6 +777,7 @@
     <p id="env2_r" v="0"/>
     <p id="triggering" v="4"/>
     <p id="gate_time" v="0"/>
+    <p id="volume" v="0.6141"/>
     <p id="tempo" v="0.7607"/>
   </Preset>
   <Preset name="Alien Chatter">
@@ -745,6 +796,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3216"/>
   </Preset>
   <Preset name="Wormhole">
     <p id="octave" v="1"/>
@@ -759,6 +811,7 @@
     <p id="env1_a" v="0.7995"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.7398"/>
+    <p id="volume" v="0.3503"/>
   </Preset>
   <Preset name="Psy Siren">
     <p id="osc1_wave" v="2"/>
@@ -773,6 +826,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.2418"/>
   </Preset>
   <Preset name="Filter Scream">
     <p id="detune" v="0.5635"/>
@@ -787,6 +841,7 @@
     <p id="env2_d" v="0.6463"/>
     <p id="env2_s" v="1"/>
     <p id="env2_r" v="0.5874"/>
+    <p id="volume" v="0.2679"/>
   </Preset>
   <Preset name="Tape Stop">
     <p id="lfo_wave" v="3"/>
@@ -801,6 +856,7 @@
     <p id="env2_d" v="0.6463"/>
     <p id="env2_s" v="1"/>
     <p id="env2_r" v="0.4505"/>
+    <p id="volume" v="0.5132"/>
   </Preset>
   <Preset name="Gated Atmosphere">
     <p id="detune" v="0.5877"/>
@@ -815,6 +871,7 @@
     <p id="env1_r" v="0.3726"/>
     <p id="triggering" v="2"/>
     <p id="gate_time" v="0.1241"/>
+    <p id="volume" v="0.6346"/>
     <p id="tempo" v="0.7607"/>
   </Preset>
   <Preset name="Psy Drone">
@@ -829,6 +886,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.7398"/>
     <p id="function" v="3"/>
+    <p id="volume" v="0.3442"/>
   </Preset>
   <Preset name="Night Pad">
     <p id="osc1_wave" v="4"/>
@@ -842,6 +900,7 @@
     <p id="env1_a" v="0.7718"/>
     <p id="env1_d" v="0.7398"/>
     <p id="env1_r" v="0.7642"/>
+    <p id="volume" v="0.3064"/>
   </Preset>
   <Preset name="Sunrise Pad">
     <p id="osc1_wave" v="0"/>
@@ -857,6 +916,7 @@
     <p id="env2_d" v="0.7642"/>
     <p id="env2_s" v="0.7"/>
     <p id="env2_r" v="0.7642"/>
+    <p id="volume" v="0.4786"/>
   </Preset>
   <Preset name="Mantra Drone">
     <p id="osc1_wave" v="3"/>
@@ -875,6 +935,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.7398"/>
     <p id="function" v="3"/>
+    <p id="volume" v="0.3645"/>
   </Preset>
   <Preset name="Trance Gate">
     <p id="osc2_octave" v="3"/>
@@ -886,6 +947,7 @@
     <p id="env1_r" v="0.3137"/>
     <p id="triggering" v="2"/>
     <p id="gate_time" v="0.1517"/>
+    <p id="volume" v="0.4721"/>
     <p id="tempo" v="0.7607"/>
   </Preset>
   <Preset name="Morning Arp">
@@ -903,6 +965,7 @@
     <p id="triggering" v="4"/>
     <p id="gate_time" v="0.0914"/>
     <p id="function" v="1"/>
+    <p id="volume" v="0.5656"/>
     <p id="tempo" v="0.7537"/>
   </Preset>
   <Preset name="Night Arp">
@@ -923,6 +986,7 @@
     <p id="gate_time" v="0.0515"/>
     <p id="function" v="1"/>
     <p id="arp_direction" v="1"/>
+    <p id="volume" v="0.537"/>
     <p id="tempo" v="0.7607"/>
   </Preset>
   <Preset name="Hypno Arp">
@@ -942,6 +1006,7 @@
     <p id="function" v="4"/>
     <p id="arp_direction" v="0"/>
     <p id="arp_memory" v="1"/>
+    <p id="volume" v="0.5643"/>
     <p id="tempo" v="0.7607"/>
   </Preset>
   <Preset name="Goa Arp">
@@ -960,6 +1025,7 @@
     <p id="gate_time" v="0.0914"/>
     <p id="function" v="1"/>
     <p id="arp_direction" v="0"/>
+    <p id="volume" v="0.3538"/>
     <p id="tempo" v="0.7607"/>
   </Preset>
   <Preset name="Synced Psy Arp">
@@ -977,6 +1043,7 @@
     <p id="triggering" v="5"/>
     <p id="gate_time" v="0.0914"/>
     <p id="function" v="1"/>
+    <p id="volume" v="0.6486"/>
     <p id="tempo" v="0.0625"/>
   </Preset>
   <Preset name="Triplet Psy Arp">
@@ -997,6 +1064,7 @@
     <p id="gate_time" v="0.1241"/>
     <p id="function" v="1"/>
     <p id="arp_direction" v="0"/>
+    <p id="volume" v="0.7096"/>
     <p id="tempo" v="0.7032"/>
   </Preset>
 </OxideBank>

@@ -28,4 +28,11 @@ Linux.
 - The ARP tab with the Melody Atoms generators and a piano roll; the PRESETS tab.
 - A look made of pictures: the skin OSCar_Studio comes with it; Export Skin writes a template to draw a skin from.
 
+New in 0.1.1: every one of the 512 factory voices can be heard, and all are equally loud: each was played and its
+VOLUME set by what was measured; some sixty that were clicks or whispers were set anew (longer notes in the short
+basses and arpeggios, more level in the organ and harpsichord waves). The plugin comes out about 10 dB louder than
+before; a project saved by 0.1.0 is read with its VOLUME turned down by as much, so it sounds as it was saved. A voice
+that takes its clock from the DAW (TRIGGERING at EXT, TEMPO at its left end) now plays while the DAW stands still as
+well: the clock runs on at the DAW's tempo.
+
 Install: see INSTALL.txt in the package.

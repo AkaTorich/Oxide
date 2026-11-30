@@ -9,11 +9,15 @@
 //   OxideTest --skin-template <folder>     the built-in look as a skin folder, as Export Skin writes it
 //   OxideTest --profile                    what a block costs: a held note, the heavy settings, silence
 //   OxideTest --render <wav>               a short line of notes of the Init sound, for listening
+//   OxideTest --loudness <plan> <out>      how loud each voice of a list plays (loudness.h)
 // The sound checks: A 440, the OCTAVE register, a filter section's low-pass and its slope, a section singing by itself
 // with Q at its end and ringing out below that, the envelopes' ranges, a released note dying and the engine going
 // quiet.
+#include "loudness.h"
+
 #include "engine/engine.h"
 #include "engine/envelope.h"
+#include "engine/knobs.h"
 #include "engine/oscar_filter.h"
 #include "plugin/plugin_processor.h"
 #include "ui/plugin_editor.h"
@@ -172,6 +176,24 @@ namespace
             for (int i = 0; i < 20000 && ! engine.silent(); ++i)
                 engine.render (left.data(), right.data(), Engine::kMaxBlock);
             check (engine.silent() && engine.activeVoices() == 0, "a released note dies and the engine goes quiet");
+        }
+        {
+            // a voice that waits for the host's clock is heard with the host stopped: the clock runs on at its tempo
+            auto s = plainSaw();
+            s.triggering = kExternal;
+            s.tempo = 0.05f;                                    // every one of the host's sixteenths
+            s.gateTime = 0.2f;
+            Engine engine;
+            engine.prepare (rate);
+            engine.setSettings (s);
+            std::vector<float> out ((size_t) rate), right ((size_t) Engine::kMaxBlock);
+            engine.noteOn (60, 1.0f, 0);
+            for (size_t start = 0; start + Engine::kMaxBlock <= out.size(); start += Engine::kMaxBlock)
+            {
+                engine.hostClock (false, 0.0, 140.0);
+                engine.render (out.data() + start, right.data(), Engine::kMaxBlock);
+            }
+            check (rms (out, out.size() / 4, out.size()) > 0.003, "TRIGGERING at EXT sounds while the host stands still");
         }
     }
 
@@ -583,6 +605,32 @@ namespace
         auto& memory = processor.memory();
         check (memory.numBanks() >= 10 && memory.size() >= 512,
                "the memory: " + juce::String (memory.numBanks()) + " banks, " + juce::String (memory.size()) + " presets");
+        {
+            // a project saved before the output level was raised sounds as it was saved: the plugin reads its own
+            // project with the level's mark taken out, as 0.1.0 wrote it, and turns VOLUME down by as much
+            const float before = 0.8f, now = volumeFromBefore (before);
+            const double was = knobs::volumeDb (before) - 20.0 * std::log10 (line::kOutputVoltsBefore);
+            const double is = knobs::volumeDb (now) - 20.0 * std::log10 (line::kOutputVoltsAtFullScale);
+            OxideProcessor writer;
+            setParam (writer.state(), kVolume, before);
+            juce::MemoryBlock saved, unmarked;
+            writer.getStateInformation (saved);
+            auto xml = juce::AudioProcessor::getXmlFromBinary (saved.getData(), (int) saved.getSize());
+            const bool marked = xml != nullptr && xml->hasAttribute ("outputVolts");
+            if (xml != nullptr)
+            {
+                xml->removeAttribute ("outputVolts");
+                juce::AudioProcessor::copyXmlToBinary (*xml, unmarked);
+            }
+            OxideProcessor older, same;
+            older.setStateInformation (unmarked.getData(), (int) unmarked.getSize());
+            same.setStateInformation (saved.getData(), (int) saved.getSize());
+            const float read = older.state().getRawParameterValue (paramId (kVolume))->load();
+            const float kept = same.state().getRawParameterValue (paramId (kVolume))->load();
+            check (std::abs (was - is) < 1.0e-6 && marked && std::abs (read - now) < 1.0e-4f && std::abs (kept - before) < 1.0e-4f,
+                   "an older project's VOLUME " + juce::String (before, 2) + " is read as " + juce::String (read, 3)
+                       + " (as loud as it was), the plugin's own as " + juce::String (kept, 2));
+        }
 
         std::unique_ptr<juce::AudioProcessorEditor> editor (processor.createEditor());
         auto save = [&] (const juce::Image& snapshot, const juce::String& name)
@@ -760,6 +808,9 @@ int main (int argc, char* argv[])
         return profile();
     if (args[0] == "--render" && args.size() > 1)
         return render (juce::File::getCurrentWorkingDirectory().getChildFile (args[1]));
+    if (args[0] == "--loudness" && args.size() > 2)
+        return loudness::measurePlan (juce::File::getCurrentWorkingDirectory().getChildFile (args[1]),
+                                      juce::File::getCurrentWorkingDirectory().getChildFile (args[2]));
     if (args[0] == "--window" && args.size() > 1)
     {
         sequencerChecks();

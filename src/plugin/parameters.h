@@ -37,6 +37,9 @@ namespace oxide
 
     juce::AudioProcessorValueTreeState::ParameterLayout createParameterLayout();
 
+    // VOLUME's knob that sounds now as `knob` did while the output's full scale was line::kOutputVoltsBefore
+    float volumeFromBefore (float knob);
+
     // Sets a parameter from the window, as one gesture
     void setParam (juce::AudioProcessorValueTreeState& state, int param, float value);
 

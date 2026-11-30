@@ -33,7 +33,7 @@ PLAIN = {
     "env2_a": 0.0, "env2_d": 0.55, "env2_s": 0.3, "env2_r": 0.45,
     "triggering": 1, "gate_time": 0.3, "function": 0, "arp_direction": 2, "arp_memory": 0,
     "osc1_special": 0, "osc2_special": 0,
-    "volume": 0.8, "fine_tune": 0.5, "tempo": 0.5,
+    "volume": 0.5, "fine_tune": 0.5, "tempo": 0.5,
 }
 
 # the switches' last position; every other parameter is a knob, 0 ... 1
@@ -162,10 +162,12 @@ def flt(attack, decay, sustain, release, delay=None):
     return dict(env2_a=attack, env2_d=decay, env2_s=sustain, env2_r=release)
 
 
-# The volume shapes most voices start from
+# The volume shapes most voices start from. The volume envelope falls evenly in decibels, its whole 60 dB in the
+# time given: a note is 20 dB down - half heard - after a third of that time, so a decay under about 0.35 s is a
+# click, not a note.
 HELD = vol(0.0, t(2.0), 1.0, t(0.25))
-PLUCKED = vol(0.0, t(0.9), 0.0, t(0.3))
-SHORT = vol(0.0, t(0.35), 0.0, t(0.08))
+PLUCKED = vol(0.0, t(1.2), 0.0, t(0.3))
+SHORT = vol(0.0, t(0.5), 0.0, t(0.08))
 SLOW = vol(a(1.2), t(3.0), 1.0, t(4.0))
 VIBRATO = dict(lfo_wave=L_TRI, lfo_rate=rate(5.5), lfo_pitch=st(0.25), lfo_intro=intro(0.5))
 

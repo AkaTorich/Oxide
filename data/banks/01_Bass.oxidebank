@@ -13,6 +13,7 @@
     <p id="env2_d" v="0.5784"/>
     <p id="env2_s" v="0.25"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.6109"/>
   </Preset>
   <Preset name="Basalt">
     <p id="octave" v="1"/>
@@ -25,6 +26,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0.35"/>
     <p id="env2_r" v="0.5285"/>
+    <p id="volume" v="0.5433"/>
   </Preset>
   <Preset name="Iron Floor">
     <p id="osc2_wave" v="2"/>
@@ -39,6 +41,7 @@
     <p id="env2_d" v="0.5571"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.3866"/>
   </Preset>
   <Preset name="Undertow">
     <p id="octave" v="1"/>
@@ -51,6 +54,7 @@
     <p id="env2_d" v="0.6274"/>
     <p id="env2_s" v="0.45"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.5377"/>
   </Preset>
   <Preset name="Tar Pit">
     <p id="octave" v="0"/>
@@ -65,6 +69,7 @@
     <p id="env2_d" v="0.5874"/>
     <p id="env2_s" v="0.15"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.3888"/>
   </Preset>
   <Preset name="Cellar Door">
     <p id="osc1_wave" v="2"/>
@@ -77,6 +82,7 @@
     <p id="env1_r" v="0.5285"/>
     <p id="env2_d" v="0.5684"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.4403"/>
   </Preset>
   <Preset name="Bedrock">
     <p id="osc1_wave" v="3"/>
@@ -91,6 +97,7 @@
     <p id="env2_d" v="0.616"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.4881"/>
   </Preset>
   <Preset name="Low Saw Drive">
     <p id="octave" v="1"/>
@@ -104,6 +111,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.2972"/>
   </Preset>
   <Preset name="Pulse Bass">
     <p id="osc1_wave" v="3"/>
@@ -118,6 +126,7 @@
     <p id="env2_d" v="0.5571"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.4806"/>
   </Preset>
   <Preset name="Fifth Bass">
     <p id="octave" v="1"/>
@@ -130,6 +139,7 @@
     <p id="env1_r" v="0.5285"/>
     <p id="env2_d" v="0.5874"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.5788"/>
   </Preset>
   <Preset name="Octave Jump">
     <p id="osc1_wave" v="3"/>
@@ -144,6 +154,7 @@
     <p id="env1_r" v="0.5285"/>
     <p id="env2_d" v="0.5684"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.4498"/>
   </Preset>
   <Preset name="Bowed Bass">
     <p id="octave" v="1"/>
@@ -158,6 +169,7 @@
     <p id="env2_d" v="0.6274"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.5684"/>
+    <p id="volume" v="0.5339"/>
   </Preset>
   <Preset name="Reese Oxide">
     <p id="octave" v="1"/>
@@ -168,6 +180,7 @@
     <p id="env_amount" v="0.6684"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3575"/>
   </Preset>
   <Preset name="Wide Reese">
     <p id="octave" v="1"/>
@@ -182,6 +195,7 @@
     <p id="env2_d" v="0.6619"/>
     <p id="env2_s" v="0.6"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.3602"/>
   </Preset>
   <Preset name="Band Bass">
     <p id="octave" v="1"/>
@@ -195,6 +209,7 @@
     <p id="env2_d" v="0.5684"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.4803"/>
   </Preset>
   <Preset name="Nasal Floor">
     <p id="osc1_wave" v="3"/>
@@ -209,16 +224,19 @@
     <p id="env1_r" v="0.5285"/>
     <p id="env2_d" v="0.5874"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.414"/>
   </Preset>
   <Preset name="Deep Sine">
     <p id="osc1_wave" v="0"/>
     <p id="octave" v="1"/>
     <p id="osc_balance" v="0"/>
-    <p id="frequency" v="0.4644"/>
-    <p id="q" v="0.0142"/>
+    <p id="filter_drive" v="0.8333"/>
+    <p id="frequency" v="0.5814"/>
+    <p id="q" v="0.0901"/>
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.429"/>
   </Preset>
   <Preset name="Sub Square">
     <p id="osc1_wave" v="2"/>
@@ -233,6 +251,7 @@
     <p id="env2_d" v="0.544"/>
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.594"/>
   </Preset>
   <Preset name="Thirty-Two Feet">
     <p id="osc1_wave" v="0"/>
@@ -245,6 +264,7 @@
     <p id="env_amount" v="0.6234"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.678"/>
   </Preset>
   <Preset name="Velvet Low">
     <p id="osc1_wave" v="0"/>
@@ -257,6 +277,7 @@
     <p id="env1_a" v="0.2888"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5571"/>
+    <p id="volume" v="0.5636"/>
   </Preset>
   <Preset name="Hollow Earth">
     <p id="osc1_wave" v="2"/>
@@ -272,6 +293,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0.5"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.5038"/>
   </Preset>
   <Preset name="Cave Hum">
     <p id="osc1_wave" v="0"/>
@@ -284,20 +306,22 @@
     <p id="env1_a" v="0.3556"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.6029"/>
+    <p id="volume" v="0.7362"/>
   </Preset>
   <Preset name="Soft Thump">
     <p id="osc1_wave" v="0"/>
     <p id="octave" v="1"/>
     <p id="osc_balance" v="0"/>
-    <p id="frequency" v="0.4966"/>
+    <p id="frequency" v="0.5451"/>
     <p id="q" v="0.2097"/>
     <p id="env_amount" v="0.7575"/>
     <p id="env1_d" v="0.675"/>
-    <p id="env1_s" v="0.8"/>
+    <p id="env1_s" v="0.9167"/>
     <p id="env1_r" v="0.5095"/>
     <p id="env2_d" v="0.466"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.858"/>
   </Preset>
   <Preset name="Pillow Bass">
     <p id="osc1_wave" v="0"/>
@@ -313,6 +337,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.6683"/>
   </Preset>
   <Preset name="Muted Pick">
     <p id="octave" v="1"/>
@@ -326,6 +351,7 @@
     <p id="env2_d" v="0.5285"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.7417"/>
   </Preset>
   <Preset name="Thump">
     <p id="osc1_wave" v="0"/>
@@ -341,6 +367,7 @@
     <p id="env2_d" v="0.4202"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.6994"/>
   </Preset>
   <Preset name="Rubber">
     <p id="osc1_wave" v="0"/>
@@ -354,6 +381,7 @@
     <p id="env2_d" v="0.5005"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.4064"/>
   </Preset>
   <Preset name="Slap Floor">
     <p id="osc1_wave" v="2"/>
@@ -368,6 +396,7 @@
     <p id="env2_d" v="0.4505"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5865"/>
   </Preset>
   <Preset name="Knock Bass">
     <p id="osc1_wave" v="3"/>
@@ -383,6 +412,7 @@
     <p id="env2_d" v="0.4071"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.7282"/>
   </Preset>
   <Preset name="Sequence Bass">
     <p id="octave" v="1"/>
@@ -396,6 +426,7 @@
     <p id="env2_d" v="0.5095"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.7043"/>
   </Preset>
   <Preset name="Short Fuse">
     <p id="octave" v="1"/>
@@ -410,6 +441,7 @@
     <p id="env2_d" v="0.485"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.6299"/>
   </Preset>
   <Preset name="Stab Bass">
     <p id="osc1_wave" v="2"/>
@@ -425,13 +457,15 @@
     <p id="env2_d" v="0.5285"/>
     <p id="env2_s" v="0.1"/>
     <p id="env2_r" v="0.4505"/>
+    <p id="volume" v="0.7224"/>
   </Preset>
   <Preset name="Wooden Bass">
     <p id="osc1_wave" v="0"/>
     <p id="octave" v="1"/>
+    <p id="filter_drive" v="0.8333"/>
     <p id="filter_type" v="2"/>
     <p id="separation" v="0.2"/>
-    <p id="frequency" v="0.4966"/>
+    <p id="frequency" v="0.5451"/>
     <p id="q" v="0.4041"/>
     <p id="env_amount" v="0.7806"/>
     <p id="env1_d" v="0.6274"/>
@@ -440,19 +474,22 @@
     <p id="env2_d" v="0.4316"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.695"/>
   </Preset>
   <Preset name="Click Floor">
     <p id="osc2_wave" v="2"/>
     <p id="octave" v="1"/>
+    <p id="filter_drive" v="0.8333"/>
     <p id="frequency" v="0.5451"/>
     <p id="q" v="0.2583"/>
     <p id="env_amount" v="0.8907"/>
     <p id="env1_d" v="0.5784"/>
-    <p id="env1_s" v="0.4"/>
+    <p id="env1_s" v="0.85"/>
     <p id="env1_r" v="0.4316"/>
     <p id="env2_d" v="0.3726"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0"/>
+    <p id="volume" v="0.5838"/>
   </Preset>
   <Preset name="Growl">
     <p id="osc1_wave" v="4"/>
@@ -467,6 +504,7 @@
     <p id="env_amount" v="0.7028"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.2965"/>
   </Preset>
   <Preset name="Rasp">
     <p id="osc1_wave" v="2"/>
@@ -481,6 +519,7 @@
     <p id="env2_d" v="0.5874"/>
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.2652"/>
   </Preset>
   <Preset name="Overdriven Floor">
     <p id="octave" v="1"/>
@@ -494,6 +533,7 @@
     <p id="env1_r" v="0.5285"/>
     <p id="env2_d" v="0.5684"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.3094"/>
   </Preset>
   <Preset name="Rusted Chain">
     <p id="osc1_wave" v="3"/>
@@ -509,6 +549,7 @@
     <p id="env2_d" v="0.544"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.34"/>
   </Preset>
   <Preset name="Engine Room">
     <p id="osc1_wave" v="2"/>
@@ -523,6 +564,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.2764"/>
   </Preset>
   <Preset name="Snarl">
     <p id="osc1_wave" v="4"/>
@@ -538,6 +580,7 @@
     <p id="env2_d" v="0.5285"/>
     <p id="env2_s" v="0.1"/>
     <p id="env2_r" v="0.5095"/>
+    <p id="volume" v="0.2761"/>
   </Preset>
   <Preset name="Distant Diesel">
     <p id="octave" v="0"/>
@@ -549,6 +592,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="osc1_special" v="5"/>
+    <p id="volume" v="0.6127"/>
   </Preset>
   <Preset name="Strong Low">
     <p id="osc2_wave" v="5"/>
@@ -562,6 +606,7 @@
     <p id="env2_d" v="0.5684"/>
     <p id="env2_r" v="0.5095"/>
     <p id="osc1_special" v="3"/>
+    <p id="volume" v="0.6408"/>
   </Preset>
   <Preset name="Double Pulse Bass">
     <p id="osc2_wave" v="2"/>
@@ -576,30 +621,35 @@
     <p id="env2_d" v="0.544"/>
     <p id="env2_r" v="0.5095"/>
     <p id="osc1_special" v="4"/>
+    <p id="volume" v="0.399"/>
   </Preset>
   <Preset name="Organ Pedal">
     <p id="octave" v="1"/>
     <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.9048"/>
     <p id="frequency" v="0.7551"/>
     <p id="q" v="0"/>
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.4505"/>
     <p id="osc1_special" v="1"/>
+    <p id="volume" v="0.5155"/>
   </Preset>
   <Preset name="Harpsi Low">
     <p id="octave" v="1"/>
     <p id="osc_balance" v="0"/>
+    <p id="filter_drive" v="0.8571"/>
     <p id="frequency" v="0.6551"/>
     <p id="q" v="0.2583"/>
     <p id="env_amount" v="0.7319"/>
     <p id="env1_d" v="0.6863"/>
-    <p id="env1_s" v="0.6"/>
+    <p id="env1_s" v="0.85"/>
     <p id="env1_r" v="0.5095"/>
     <p id="env2_d" v="0.5874"/>
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5095"/>
     <p id="osc1_special" v="2"/>
+    <p id="volume" v="0.5209"/>
   </Preset>
   <Preset name="Ring Floor">
     <p id="osc2_wave" v="0"/>
@@ -615,19 +665,22 @@
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.544"/>
     <p id="osc1_special" v="7"/>
+    <p id="volume" v="0.5524"/>
   </Preset>
   <Preset name="Bell Bottom">
     <p id="osc2_wave" v="0"/>
     <p id="octave" v="1"/>
     <p id="osc2_octave" v="1"/>
     <p id="osc_balance" v="0.4"/>
+    <p id="filter_drive" v="0.8333"/>
     <p id="frequency" v="0.6451"/>
     <p id="q" v="0.1695"/>
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7243"/>
-    <p id="env1_s" v="0.7"/>
+    <p id="env1_s" v="0.8667"/>
     <p id="env1_r" v="0.5684"/>
     <p id="osc1_special" v="6"/>
+    <p id="volume" v="0.4811"/>
   </Preset>
   <Preset name="Gapped Low">
     <p id="octave" v="0"/>
@@ -640,6 +693,7 @@
     <p id="env2_d" v="0.5874"/>
     <p id="env2_r" v="0.5095"/>
     <p id="osc1_special" v="8"/>
+    <p id="volume" v="0.7088"/>
   </Preset>
   <Preset name="Hollow Wave Bass">
     <p id="osc2_wave" v="2"/>
@@ -652,6 +706,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
     <p id="osc1_special" v="9"/>
+    <p id="volume" v="0.6306"/>
   </Preset>
   <Preset name="Harsh Floor">
     <p id="octave" v="0"/>
@@ -666,6 +721,7 @@
     <p id="env2_s" v="0.2"/>
     <p id="env2_r" v="0.5095"/>
     <p id="osc1_special" v="10"/>
+    <p id="volume" v="0.4186"/>
   </Preset>
   <Preset name="Wobble">
     <p id="octave" v="1"/>
@@ -678,6 +734,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.34"/>
   </Preset>
   <Preset name="Slow Wobble">
     <p id="osc1_wave" v="2"/>
@@ -690,6 +747,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.4004"/>
   </Preset>
   <Preset name="Square Wobble">
     <p id="octave" v="1"/>
@@ -703,6 +761,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3416"/>
   </Preset>
   <Preset name="Random Floor">
     <p id="osc1_wave" v="3"/>
@@ -716,6 +775,7 @@
     <p id="env_amount" v="0.5"/>
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.5285"/>
+    <p id="volume" v="0.3323"/>
   </Preset>
   <Preset name="Glide Bass">
     <p id="octave" v="1"/>
@@ -729,6 +789,7 @@
     <p id="env2_d" v="0.5874"/>
     <p id="env2_r" v="0.5095"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.4969"/>
   </Preset>
   <Preset name="Slide Floor">
     <p id="osc1_wave" v="2"/>
@@ -744,6 +805,7 @@
     <p id="env2_s" v="0.25"/>
     <p id="env2_r" v="0.5095"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.5099"/>
   </Preset>
   <Preset name="Fixed Slide">
     <p id="osc1_wave" v="3"/>
@@ -759,6 +821,7 @@
     <p id="env2_d" v="0.5784"/>
     <p id="env2_r" v="0.5095"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.4145"/>
   </Preset>
   <Preset name="Stepped Slide">
     <p id="octave" v="1"/>
@@ -772,6 +835,7 @@
     <p id="env2_d" v="0.5874"/>
     <p id="env2_r" v="0.5095"/>
     <p id="triggering" v="0"/>
+    <p id="volume" v="0.4651"/>
   </Preset>
   <Preset name="Breathing Bass">
     <p id="osc1_wave" v="4"/>
@@ -787,6 +851,7 @@
     <p id="env2_d" v="0.6029"/>
     <p id="env2_s" v="0.4"/>
     <p id="env2_r" v="0.544"/>
+    <p id="volume" v="0.4446"/>
   </Preset>
   <Preset name="Delayed Bite">
     <p id="octave" v="1"/>
@@ -800,6 +865,7 @@
     <p id="env2_d" v="0.544"/>
     <p id="env2_s" v="0"/>
     <p id="env2_r" v="0.12"/>
+    <p id="volume" v="0.4373"/>
   </Preset>
   <Preset name="Duo Bass">
     <p id="octave" v="1"/>
@@ -811,6 +877,7 @@
     <p id="env2_d" v="0.5874"/>
     <p id="env2_r" v="0.5095"/>
     <p id="function" v="2"/>
+    <p id="volume" v="0.4943"/>
   </Preset>
   <Preset name="Duo Root Fifth">
     <p id="osc1_wave" v="2"/>
@@ -823,6 +890,7 @@
     <p id="env2_d" v="0.5684"/>
     <p id="env2_r" v="0.5095"/>
     <p id="function" v="2"/>
+    <p id="volume" v="0.4831"/>
   </Preset>
   <Preset name="Pedal Duo">
     <p id="osc1_wave" v="0"/>
@@ -836,6 +904,7 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.544"/>
     <p id="function" v="5"/>
+    <p id="volume" v="0.5135"/>
   </Preset>
   <Preset name="Held Low Drone">
     <p id="octave" v="0"/>
@@ -849,5 +918,6 @@
     <p id="env1_d" v="0.7053"/>
     <p id="env1_r" v="0.6463"/>
     <p id="function" v="3"/>
+    <p id="volume" v="0.4759"/>
   </Preset>
 </OxideBank>

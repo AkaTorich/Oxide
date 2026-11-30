@@ -13,7 +13,7 @@ def v(name, *parts, **knobs):
 
 # sixteenths at 125 beats a minute, each struck by both envelopes, the gate half the step
 STEPS = dict(function=ARP, arp_direction=UP, triggering=RPT12, tempo=pulses(125), gate_time=gate(0.06))
-TICK = vol(0.0, t(0.3), 0.0, t(0.08))
+TICK = vol(0.0, t(0.5), 0.0, t(0.08))
 NIP = flt(0.0, t(0.18), 0.0, 0.0)
 REMEMBERS = dict(function=ARP_HOLD, arp_memory=MEMORY)
 SYNCED = dict(triggering=EXT, tempo=divide(1))
@@ -28,13 +28,13 @@ VOICES = [
       env_amount=oc(3.0)),
     v("Up And Down", STEPS, TICK, NIP, arp_direction=UP_DOWN, osc2_wave=PW, pulse_width=0.4, frequency=hz(1100),
       q=q(2.5), env_amount=oc(3.0)),
-    v("Bright Sixteenths", STEPS, vol(0.0, t(0.25), 0.0, t(0.06)), flt(0.0, t(0.12), 0.0, 0.0), tempo=pulses(132),
+    v("Bright Sixteenths", STEPS, vol(0.0, t(0.45), 0.0, t(0.06)), flt(0.0, t(0.12), 0.0, 0.0), tempo=pulses(132),
       octave=F4, osc1_wave=TRI, osc2_wave=SQR, osc_balance=0.4, frequency=hz(2500), q=q(2.0), env_amount=oc(2.0)),
     v("Triplet Arp", STEPS, TICK, NIP, tempo=pulses(110, 3), gate_time=gate(0.08), osc1_wave=PW, pulse_width=0.5,
       frequency=hz(1000), q=q(3.0), env_amount=oc(3.0)),
     v("Eighth Note Arp", STEPS, vol(0.0, t(0.8), vs(-12.0), t(0.25)), flt(0.0, t(0.4), 0.2, t(0.2)),
       tempo=pulses(120, 2), gate_time=gate(0.2), detune=ct(9), frequency=hz(800), q=q(2.0), env_amount=oc(2.5)),
-    v("Thirty-Second Run", STEPS, vol(0.0, t(0.12), 0.0, t(0.03)), flt(0.0, t(0.08), 0.0, 0.0), tempo=pulses(100, 8),
+    v("Thirty-Second Run", STEPS, vol(0.0, t(0.3), 0.0, t(0.03)), flt(0.0, t(0.08), 0.0, 0.0), tempo=pulses(100, 8),
       gate_time=gate(0.03), osc1_wave=SQR, osc_balance=0.0, frequency=hz(1500), q=q(3.0), env_amount=oc(2.5)),
     v("Glass Arp", STEPS, vol(0.0, t(1.2), 0.0, t(0.4)), gate_time=gate(0.1), octave=F4, osc1_special=WAVE_8,
       osc2_wave=TRI, osc_balance=0.4, frequency=hz(4000), q=q(1.0), env_amount=0.5),
@@ -87,11 +87,11 @@ VOICES = [
     # ---- bass arpeggios
     v("Bass Arp", STEPS, vol(0.0, t(0.3), 0.0, t(0.06)), flt(0.0, t(0.15), 0.0, 0.0), octave=F16, frequency=hz(1400),
       q=q(2.5), env_amount=oc(3.0)),
-    v("Rolling Arp Bass", STEPS, vol(0.0, t(0.15), 0.0, t(0.04)), flt(0.0, t(0.08), 0.0, 0.0), tempo=pulses(140),
-      gate_time=gate(0.05), octave=F16, osc1_wave=PW, pulse_width=0.6, osc_balance=0.0, frequency=hz(1800),
-      q=q(2.0), env_amount=oc(3.5)),
-    v("Sub Arp", STEPS, vol(0.0, t(0.4), 0.0, t(0.08)), octave=F32, osc1_wave=TRI, osc2_wave=SQR, osc_balance=0.2,
-      frequency=hz(2000), q=q(1.0), env_amount=0.5),
+    v("Rolling Arp Bass", STEPS, vol(0.0, t(0.4), 0.0, t(0.04)), flt(0.0, t(0.08), 0.0, 0.0), tempo=pulses(140),
+      gate_time=gate(0.05), octave=F16, osc1_wave=PW, pulse_width=0.6, osc_balance=0.0, frequency=hz(1800), q=q(2.0),
+      env_amount=oc(3.5)),
+    v("Sub Arp", STEPS, vol(0.0, t(0.4), 0.0, t(0.08)), octave=F32, osc1_wave=TRI, osc2_wave=SQR, osc_balance=0.4,
+      frequency=hz(2000), q=q(1.0), env_amount=0.5, filter_drive=db(5.0)),
     v("Octave Bass Arp", STEPS, vol(0.0, t(0.3), 0.0, t(0.06)), flt(0.0, t(0.15), 0.0, 0.0), octave=F16,
       osc2_octave=shift(1), osc_balance=0.4, frequency=hz(1500), q=q(3.0), env_amount=oc(3.0)),
     v("Pulse Bass Arp", STEPS, vol(0.0, t(0.3), 0.0, t(0.06)), flt(0.0, t(0.15), 0.0, 0.0), octave=F16,
@@ -101,8 +101,8 @@ VOICES = [
       glide_time=glide(0.08), frequency=hz(1200), q=q(14.0), env_amount=oc(3.5), filter_drive=db(6.0)),
     v("Deep Arp", STEPS, vol(0.0, t(0.5), 0.0, t(0.1)), flt(0.0, t(0.25), 0.0, 0.0), octave=F16, detune=ct(10),
       frequency=hz(600), q=q(4.0), env_amount=oc(2.5)),
-    v("Funky Arp", STEPS, vol(0.0, t(0.2), 0.0, t(0.05)), flt(0.0, t(0.1), 0.0, 0.0), tempo=pulses(110), octave=F16,
-      osc1_wave=SQR, osc_balance=0.0, filter_type=BP, separation=0.2, frequency=hz(1500), q=q(5.0),
+    v("Funky Arp", STEPS, vol(0.0, t(0.45), 0.0, t(0.05)), flt(0.0, t(0.1), 0.0, 0.0), tempo=pulses(110), octave=F16,
+      osc1_wave=SQR, osc_balance=0.0, filter_type=BP, separation=0.2, frequency=hz(900), q=q(5.0),
       env_amount=oc(2.5)),
 
     # ---- bells, keys and strings
@@ -112,12 +112,13 @@ VOICES = [
     v("Harp Arp", STEPS, vol(0.0, t(1.4), 0.0, t(0.5)), flt(0.0, t(0.4), 0.0, 0.0), tempo=pulses(96, 3),
       osc1_wave=PW, pulse_width=0.55, osc2_wave=TRI, osc2_octave=shift(1), frequency=hz(1600), q=q(1.5),
       env_amount=oc(2.0)),
-    v("Marimba Arp", STEPS, vol(0.0, t(0.6), 0.0, t(0.2)), flt(0.0, t(0.1), 0.0, 0.0), osc1_wave=TRI,
-      osc_balance=0.0, filter_type=BP, separation=0.1, frequency=hz(1400), q=q(4.0), env_amount=oc(2.0)),
+    v("Marimba Arp", STEPS, vol(0.0, t(0.6), 0.0, t(0.2)), flt(0.0, t(0.1), 0.0, 0.0), osc1_wave=SQR, osc_balance=0.0,
+      filter_type=BP, separation=0.1, frequency=hz(700), q=q(3.0), env_amount=oc(2.0)),
     v("Harpsichord Arp", STEPS, vol(0.0, t(1.0), 0.0, t(0.2)), flt(0.0, t(0.5), 0.0, 0.0), osc1_special=HARPSICHORD,
       osc2_wave=OSC1, osc2_octave=shift(1), osc_balance=0.4, frequency=hz(2500), q=q(1.5), env_amount=oc(2.0)),
     v("Organ Arp", vol(0.0, t(2.0), 1.0, t(0.05)), function=ARP, arp_direction=UP_DOWN, triggering=MULT,
-      tempo=pulses(125), osc1_special=FULL_ORGAN, osc_balance=0.0, frequency=hz(5000), q=0.0, env_amount=0.5),
+      tempo=pulses(125), osc1_special=FULL_ORGAN, osc_balance=0.0, frequency=hz(5000), q=0.0, env_amount=0.5,
+      filter_drive=db(8.0)),
     v("Celesta Arp", STEPS, vol(0.0, t(0.9), 0.0, t(0.3)), gate_time=gate(0.08), octave=F2, osc1_wave=TRI,
       osc_balance=0.0, frequency=hz(6000), q=q(1.0), env_amount=0.5),
     v("Steel Arp", STEPS, vol(0.0, t(0.8), 0.0, t(0.3)), flt(0.0, t(0.2), 0.0, 0.0), osc1_special=WAVE_11,
@@ -136,12 +137,12 @@ VOICES = [
     v("Double Pulse Arp", STEPS, TICK, NIP, osc1_special=DOUBLE_PULSE, osc2_wave=OSC1, osc2_octave=shift(-1),
       osc_balance=0.4, frequency=hz(1300), q=q(2.5), env_amount=oc(2.5)),
     v("Random Wave Arp", STEPS, TICK, osc1_special=RANDOM_WAVE, osc_balance=0.0, frequency=hz(3000), q=q(1.5),
-      env_amount=0.5),
+      env_amount=0.5, filter_drive=db(7.0)),
     v("Gapped Arp", STEPS, TICK, NIP, osc1_special=WAVE_10, osc2_wave=OSC1, detune=ct(7), frequency=hz(1800),
       q=q(2.0), env_amount=oc(2.0)),
     v("Harsh Arp", STEPS, TICK, NIP, osc1_special=WAVE_12, osc_balance=0.0, frequency=hz(1500), q=q(4.0),
       env_amount=oc(2.5), filter_drive=db(8.0)),
-    v("Tick Arp", STEPS, vol(0.0, t(0.06), 0.0, t(0.02)), gate_time=gate(0.03), noise_balance=0.35, octave=F4,
+    v("Tick Arp", STEPS, vol(0.0, t(0.25), 0.0, t(0.02)), gate_time=gate(0.04), noise_balance=0.35, octave=F4,
       osc1_wave=SQR, filter_type=HP, frequency=hz(1500), q=q(3.0), env_amount=0.5),
     v("Trill Arp", STEPS, vol(0.0, t(0.5), 0.0, t(0.1)), NIP, tempo=pulses(100, 2), gate_time=gate(0.2),
       lfo_wave=L_SQR, lfo_rate=rate(14.0), lfo_pitch=st(2.0), osc1_wave=PW, pulse_width=0.5, frequency=hz(1500),
@@ -167,7 +168,7 @@ VOICES = [
       gate_time=gate(0.2), detune=ct(9), frequency=hz(800), q=q(2.5), env_amount=oc(3.0)),
     v("Synced Memory", STEPS, SYNCED, REMEMBERS, TICK, NIP, arp_direction=UP_DOWN, osc1_wave=PW, pulse_width=0.7,
       frequency=hz(1000), q=q(4.0), env_amount=oc(3.0)),
-    v("Synced Bass Arp", STEPS, SYNCED, vol(0.0, t(0.2), 0.0, t(0.05)), flt(0.0, t(0.1), 0.0, 0.0), octave=F16,
+    v("Synced Bass Arp", STEPS, SYNCED, vol(0.0, t(0.45), 0.0, t(0.05)), flt(0.0, t(0.1), 0.0, 0.0), octave=F16,
       frequency=hz(1600), q=q(2.5), env_amount=oc(3.5)),
     v("Synced Filter Steps", HELD, NIP, function=ARP, arp_direction=UP, triggering=RPT2, tempo=EXT_CLOCK,
       gate_time=gate(0.06), osc2_wave=PW, pulse_width=0.5, frequency=hz(600), q=q(9.0), env_amount=oc(3.5)),

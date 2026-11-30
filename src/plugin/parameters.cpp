@@ -122,6 +122,13 @@ namespace oxide
         return layout;
     }
 
+    float volumeFromBefore (float knob)
+    {
+        // the knob is an audio taper, 40 dB a tenth of its turn (knobs::volumeDb): the same sound needs it lower
+        // by the decibels the full scale came down, halved in the knob's own exponent
+        return (float) (knob * std::sqrt (line::kOutputVoltsAtFullScale / line::kOutputVoltsBefore));
+    }
+
     void setParam (juce::AudioProcessorValueTreeState& state, int param, float value)
     {
         if (auto* p = state.getParameter (paramId (param)))
